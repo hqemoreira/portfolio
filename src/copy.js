@@ -15,7 +15,7 @@ export const HERO_SUBLINE =
   'Two decades in international commercial operations, across markets, customers and complex processes.'
 
 export const HERO_SUPPORT =
-  'That experience is the foundation. Applied AI extends it into clearer processes and practical tools.'
+  'International commercial experience, multilingual communication and cross-cultural collaboration, combined with applied AI and digital capabilities.'
 
 export const HERO_FOCUS = 'International B2B · Commercial Growth · Applied AI'
 
@@ -31,7 +31,7 @@ export const SITE_DESCRIPTION =
 
 export const GRYPS_PRIMARY_CTA = 'Explore the GRYPS prototype'
 
-/** Capabilities — six transferable ways of working. */
+/** Capabilities — seven transferable ways of working. */
 export const CAPABILITIES_HEADLINE = 'What I bring'
 
 export const CAPABILITIES_GROUPS = [
@@ -52,6 +52,10 @@ export const CAPABILITIES_GROUPS = [
     items: 'Understanding customer needs, relationships and the commercial context behind decisions.',
   },
   {
+    title: 'International & Cross-Cultural Commercial Engagement',
+    items: 'Multilingual communication, international customer relationships, cross-cultural collaboration and stakeholder coordination across diverse business environments.',
+  },
+  {
     title: 'Turning complexity into action',
     items: 'Breaking down complicated situations and translating insight into practical improvements.',
   },
@@ -62,7 +66,7 @@ export const CAPABILITIES_GROUPS = [
 ]
 
 export const EXPERIENCE_PARAS = [
-  'Nearly two decades in international B2B commercial work have shaped how I understand customers, markets and the operational realities behind commercial decisions. It means seeing the whole picture — from pricing and planning to supply, delivery and customer relationships.',
+  'Nearly two decades in international B2B commercial work have shaped how I understand customers, markets and the operational realities behind commercial decisions. My experience spans international customer and agent-market management, pricing, contracts, demand alignment and portfolio performance, working across different functions and business environments.',
   'I look for the gaps: missing information, a handover that arrives late, or a decision being prepared without the context it needs.',
   'Today, I bring that experience into new challenges, exploring how digital solutions and applied AI can help businesses work better, make informed decisions and turn complexity into practical improvements.',
 ]
@@ -206,7 +210,7 @@ export const TRIANGORA_CAPTION =
 export const TRIANGORA_BLURB = FEATURED_PROJECTS.triangora.blurb
 
 export const MONOPATI_ONGOING =
-  'Monopati · further development — applied AI on a commercial foundation · three OpenAI Academy courses done · Power Platform next'
+  'Monopati · further development — applied AI on a commercial foundation. Completed OpenAI Academy learning programmes in AI Foundations, Applied AI Foundations and Scope AI Solutions. Power Platform next.'
 
 /** Hero — short portfolio framing (identity over storefront disclaimers). */
 export const HERO_PORTFOLIO_LINE =

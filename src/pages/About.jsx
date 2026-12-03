@@ -10,7 +10,7 @@ export default function About({ theme = 'dark' }) {
         I work in international commercial operations, with customers and with the processes that carry a commitment from the first conversation through to delivery.
       </LegalP>
       <LegalP>
-        That work has run across several markets and customer accounts at the same time. Commercial priorities compete, and the task is to see which ones matter, then bring the teams around an account to the same understanding of what the customer needs and what the business can deliver.
+        That work has run across several markets and customer accounts at the same time. Commercial priorities compete, and the task is to see which ones matter, then bring the teams around an account to the same understanding of what the customer needs and what the business can deliver. Multilingual communication and cross-cultural collaboration support that work: customer relationships, commercial priorities and stakeholder expectations differ across business environments, and the coordination has to reflect that.
       </LegalP>
       <LegalP>
         The journey runs from identifying demand and preparing a bid, through coordination and delivery, and on into the customer relationship. Information and decisions have to travel with the work, across teams and countries, or the next handover starts from a gap.

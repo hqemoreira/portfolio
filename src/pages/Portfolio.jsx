@@ -1415,7 +1415,7 @@ export default function Portfolio({ theme = 'dark' }) {
               name: 'What is this site?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'A personal reskilling portfolio for Henrique Moreira (Espoo, Finland). The foundation is an international commercial career. GRYPS, Triangora and Morea are non-commercial prototypes that extend that experience. Earlier prototypes are Grantemia, Velu, Lycaon, DisclAI, and Iraun. LitrixEU is not a project on this site. Monopati is the study path. Machine-readable guidance: https://henriquemoreira.eu/llms.txt',
+                text: 'A personal reskilling portfolio for Henrique Moreira (Espoo, Finland). The foundation is an international commercial career. GRYPS, Triangora and Morea are non-commercial prototypes that extend that experience. Earlier prototypes are Grantemia, Velu, Lycaon, DisclAI, and Iraun. Monopati is the study path. Machine-readable guidance: https://henriquemoreira.eu/llms.txt',
               },
             },
             {

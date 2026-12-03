@@ -16,7 +16,7 @@ const ROLES = [
     place: 'Finland · International industrial B2B (paperboard)',
     points: [
       'Grew Portugal sales volume by +9.84% avg / year. Achieved average annual selling-price growth of 2.97% in Portugal. Delivered +4.26% annual price growth in international agent markets.',
-      'Full commercial responsibility for Portugal and 50 international customer accounts across agent markets in Europe and MEA.',
+      'Full commercial responsibility for Portugal and 50 international customer accounts across agent markets in Europe and MEA, including cross-cultural stakeholder coordination.',
       'Pricing strategy, contract negotiations and multi-year agreements. Demand alignment and portfolio performance. Commercial forecasting, budgeting and reporting. SAP/CRM Advanced Key User.',
       'Improved commercial reporting and visibility through SAP, BW, CRM and Power BI.',
       'Cross-functional collaboration with Supply Chain, Demand Planning, Logistics, Customer Service, Credit Control, Marketing and Sustainability.',
@@ -37,15 +37,15 @@ const ROLES = [
     place: 'Belgium / Finland',
     points: [
       'International order-to-delivery management. Export documentation and compliance. CRM customer master data and service agreements.',
-      'Coordination with Sales, Mill Operations and Credit Management. Process improvement and service reliability.',
+      'Coordination with Sales, Mill Operations and Credit Management across international teams. Process improvement and service reliability.',
     ],
   },
 ]
 
 const CAPABILITIES = [
-  ['Business & international management (established at Metsä Board)', 'International B2B sales and business development, customer and key account management, commercial operations and business insights, pricing, market development and commercial performance, cross-functional coordination and process improvement.'],
-  ['Product & systems thinking (evolving application)', 'Problem discovery, process improvement, business analysis, workflow design and solution design.'],
-  ['Applied AI & technology (developing through practice)', 'AI product prototyping, multi-agent workflows, automation, evidence verification, and AI quality and evaluation.'],
+  ['Business & international management (established at Metsä Board)', 'International B2B sales and business development, customer and key account management, commercial operations and business insights, pricing, market development and commercial performance, cross-functional coordination and process improvement, and cross-cultural stakeholder engagement.'],
+  ['Product & systems thinking (evolving application)', 'Problem discovery, process improvement, business analysis, workflow design, solution design and AI solution scoping.'],
+  ['Applied AI & technology (developing through practice)', 'AI product prototyping, multi-agent workflows, automation, evidence verification, AI quality and evaluation, and AI-enabled commercial workflows.'],
   ['Enterprise systems experience', 'SAP, Power BI, CRM, BW, and Microsoft Power Platform / Power Automate (PL-900 & PL-200 in progress).'],
   ['Prototype stack (evidence, not the headline)', 'Next.js, Neon, MapLibre, Vite, React, Vercel, and optional Mistral.'],
 ]
@@ -108,11 +108,11 @@ export default function Cv({ theme = 'dark' }) {
         <h1 style={{ fontFamily: "'Fraunces', serif", fontWeight: 200, fontStyle: 'italic', fontSize: phone ? '40px' : 'clamp(44px, 6vw, 64px)', letterSpacing: '-0.03em', lineHeight: 1.05, color: c.ink, margin: '0 0 14px' }}>
           Henrique Moreira
         </h1>
-        <p style={{ fontFamily: "'Syne', sans-serif", fontSize: phone ? '15px' : '17px', fontWeight: 700, letterSpacing: '0.01em', color: c.ink, lineHeight: 1.35, margin: '0 0 8px' }}>
-          International B2B Sales & Commercial Management
+        <p style={{ fontFamily: "'Syne', sans-serif", fontSize: phone ? '14px' : '16px', fontWeight: 700, letterSpacing: '0.01em', color: c.ink, lineHeight: 1.4, margin: '0 0 8px', maxWidth: 680 }}>
+          International B2B Sales & Commercial Management | Commercial Excellence | Applied AI & Digital Transformation
         </p>
         <p style={{ fontFamily: "'Lora', serif", fontSize: '16px', lineHeight: 1.55, color: c.body, margin: '0 0 18px', maxWidth: 620 }}>
-          Applied AI and digital capabilities for commercial processes and business transformation.
+          Commercial experience amplified by applied AI and digital capabilities.
         </p>
         <p style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: '11px', lineHeight: 1.7, color: c.muted, margin: '0 0 18px' }}>
           Espoo, Finland
@@ -151,9 +151,14 @@ export default function Cv({ theme = 'dark' }) {
 
         <section className="cv-block" style={{ marginBottom: 36 }}>
           <SectionTitle color={c.amber}>Profile</SectionTitle>
-          <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.7, margin: 0 }}>
-            International B2B sales and commercial management professional at Metsä Board, from customer service and sales support to sales management across Portugal and 50 international customer accounts in agent markets across Europe and MEA. Applied AI and digital capabilities extend that experience into commercial processes and business transformation. GRYPS is the lead research prototype; Triangora and Morea follow. Monopati tracks further study.
-          </p>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+            <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.7, margin: 0 }}>
+              International B2B commercial professional with 18 years at Metsä Board across industrial business environments, combining commercial management, customer relationships, business process improvement and commercial insights. Experienced in international customer and agent-market coordination, stakeholder engagement and cross-cultural business environments. Multilingual communication supports the ability to build relationships and coordinate commercial activities across diverse markets.
+            </p>
+            <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.7, margin: 0 }}>
+              Combines extensive commercial experience with developing applied AI and digital capabilities for business process improvement, commercial analysis and business transformation. Recent professional development includes OpenAI Academy learning in AI Foundations, Applied AI Foundations and Scope AI Solutions, complemented by practical experimentation with AI-enabled workflows and digital prototypes. GRYPS is the lead research prototype; Triangora and Morea follow. Monopati tracks further study.
+            </p>
+          </div>
         </section>
 
         <section className="cv-block" style={{ marginBottom: 36 }}>
@@ -203,11 +208,11 @@ export default function Cv({ theme = 'dark' }) {
         <section className="cv-block" style={{ marginBottom: 36 }}>
           <SectionTitle color={c.amber}>Certifications & development</SectionTitle>
           <ul style={{ margin: 0, paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 6 }}>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>OpenAI Academy — Scope AI Solutions, AI Foundations, Applied AI Foundations (Nov 2026).</li>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>Microsoft Power Platform PL-900 and PL-200 — in progress (target end of Jan 2027).</li>
+            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>Microsoft Power Platform PL-900 and PL-200 — in progress (target end of January 2027).</li>
+            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>OpenAI Academy: AI Foundations · Applied AI Foundations · Scope AI Solutions.</li>
             <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>Certified Lean Six Sigma Green Belt | BPM Master Class.</li>
             <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
-              Ongoing study path in applied AI, automation and systems design —{' '}
+              Ongoing study in applied AI, automation and systems design —{' '}
               <a href="https://monopati.vercel.app/progress" style={{ color: c.body }}>monopati.vercel.app/progress</a>.
             </li>
           </ul>
