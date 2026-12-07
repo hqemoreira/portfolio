@@ -137,7 +137,7 @@ SVG monogram — keep path data and brand colours unchanged unless explicitly re
 | Variable | Where | Notes |
 |---|---|---|
 | *(none required)* | — | Local `npm run dev` needs no secrets. |
-| `GROQ_API_KEY` / legacy `MISTRAL_API_KEY` | — | **Not used** by this repo (no AI route). Do not keep orphan provider keys in Vercel for this project. |
+| `GROQ_API_KEY` | — | **Not used** by this repo (no AI route). Do not store unused provider keys in Vercel for this project. |
 
 Theme and portfolio page itself need no client env vars.
 

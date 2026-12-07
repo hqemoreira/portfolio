@@ -34,7 +34,7 @@ Out of scope:
 
 - Never commit `.env`, API keys, or tokens. Use `.env.example` for placeholders only.
 - Server secrets (if any) belong in the Vercel project environment — set via `vercel env add` or the Vercel dashboard, not in git.
-- This site currently has **no live AI API route**; do not assume a `GROQ_API_KEY` or legacy `MISTRAL_API_KEY` is required to run the portfolio locally.
+- This site currently has **no live AI API route**; do not assume a `GROQ_API_KEY` is required to run the portfolio locally.
 
 ## Preferred disclosure
 
