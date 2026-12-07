@@ -267,10 +267,10 @@ export const GRYPS_CASE = {
   architecture: {
     label: 'Architecture and technology',
     paras: [
-      'The system is the loop. Stack is evidence, not the headline: Next.js application, Neon (EU) for persistence where needed, MapLibre for geographic context, optional Mistral for prose that cannot alter the score, deployed on Vercel.',
+      'The system is the loop. Stack is evidence, not the headline: Next.js application, Neon (EU) for persistence where needed, MapLibre for geographic context, optional GroqCloud for prose that cannot alter the score, deployed on Vercel.',
       'Logic stays interchangeable — another model or map library should not redefine what a Signature means. The hiring proof is the closed decision-support object, not a wall of vendor logos.',
     ],
-    stack: 'Next.js · Neon (EU) · MapLibre · optional Mistral · Vercel',
+    stack: 'Next.js · Neon (EU) · MapLibre · optional GroqCloud · Vercel',
   },
   demonstration: {
     label: 'Demonstration and outputs',

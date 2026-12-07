@@ -47,7 +47,7 @@ const CAPABILITIES = [
   ['Product & systems thinking (evolving application)', 'Problem discovery, process improvement, business analysis, workflow design, solution design and AI solution scoping.'],
   ['Applied AI & technology (developing through practice)', 'AI product prototyping, multi-agent workflows, automation, evidence verification, AI quality and evaluation, and AI-enabled commercial workflows.'],
   ['Enterprise systems experience', 'SAP, Power BI, CRM, BW, and Microsoft Power Platform / Power Automate (PL-900 & PL-200 in progress).'],
-  ['Prototype stack (evidence, not the headline)', 'Next.js, Neon, MapLibre, Vite, React, Vercel, and optional Mistral.'],
+  ['Prototype stack (evidence, not the headline)', 'Next.js, Neon, MapLibre, Vite, React, Vercel, and optional GroqCloud.'],
 ]
 
 function SectionTitle({ children, color }) {

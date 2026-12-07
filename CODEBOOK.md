@@ -16,7 +16,7 @@
 - **Hiring spear:** CTA deep-links `https://gryps.vercel.app/#advisor` — name the **Resilience Signature** as the result. Morea is secondary educational context.
 - **Systems over stamps:** Story credentials lead with systems practice + GRYPS build proof; SAP/Power BI/CRM/BW remain as Corporate Tools (secondary, no employer named). Loop copy: assess → score → rank → document; no email for initial Signature.
 - **GitHub front door:** public `README.md` (posture + stack + how to run); architecture stays in this codebook. Proprietary `LICENSE` harmonized with sibling portfolio repos.
-- **Stack honesty:** footer and README claim only technologies this repo uses (Vite · React · React Router · Vercel). Do not list Next.js / Neon / Resend / Cloudflare / Mistral unless they land in this tree.
+- **Stack honesty:** footer and README claim only technologies this repo uses (Vite · React · React Router · Vercel). Do not list Next.js / Neon / Resend / Cloudflare / GroqCloud unless they land in this tree.
 
 ### Changelog — 2026-11
 
@@ -137,7 +137,7 @@ SVG monogram — keep path data and brand colours unchanged unless explicitly re
 | Variable | Where | Notes |
 |---|---|---|
 | *(none required)* | — | Local `npm run dev` needs no secrets. |
-| `MISTRAL_API_KEY` | — | **Not used** by this repo after removal of `api/gemini.js`. Re-document here if a server AI route returns. |
+| `GROQ_API_KEY` / legacy `MISTRAL_API_KEY` | — | **Not used** by this repo (no AI route). Do not keep orphan provider keys in Vercel for this project. |
 
 Theme and portfolio page itself need no client env vars.
 
