@@ -88,7 +88,7 @@ return (
 
 - **UI language:** English only (spoken-languages section is biography, not UI locale).
 - **Dashes:** em dash (—) for sentence breaks; middle dot (·) for coords/meta lists; hyphen for compounds.
-- **Product names:** GRYPS (live) · Morea (Evidence Pack) · Grantemia · Velu · Lycaon · DisclAI · Iraun · FORGE.
+- **Product names:** Showcase = GRYPS → Triangora → Morea. Shelved = Velu · Grantemia · Iraun · Lycaon · DisclAI. FORGE private. Oso not public (parked idea only).
 - **FORGE:** personal/internal projects dashboard only — not a public product. Show `forge.henriquemoreira.eu (private — no public access)`; do not deep-link visitors to login.
 - **Unmounted demos:** do not keep dead demo components in-tree; remove rather than leave for “maybe later.”
 

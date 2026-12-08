@@ -862,11 +862,11 @@ function Capabilities({ isLight }) {
 }
 
 const ARCHIVES = [
-  { name: 'Grantemia', blurb: 'Research-funding matching · shelved learning', href: 'https://grantemia.fi' },
-  { name: 'Velu', blurb: 'B2B ops intelligence modules · research prototype', href: 'https://velu.fi' },
-  { name: 'Lycaon', blurb: 'Anticipatory foresight · exploratory, not active', href: 'https://lycaon.vercel.app' },
-  { name: 'DisclAI', blurb: 'EU AI Act drafting demo · exploratory', href: 'https://disclai.vercel.app' },
-  { name: 'Iraun', blurb: 'Personal AI ops assistant · exploratory', href: 'https://iraun.vercel.app' },
+  { name: 'Velu', blurb: 'B2B ops intelligence modules · shelved', href: 'https://velu.fi' },
+  { name: 'Grantemia', blurb: 'Research-funding matching · shelved', href: 'https://grantemia.fi' },
+  { name: 'Iraun', blurb: 'Personal AI ops assistant · shelved', href: 'https://iraun.vercel.app' },
+  { name: 'Lycaon', blurb: 'Anticipatory foresight · shelved', href: 'https://lycaon.vercel.app' },
+  { name: 'DisclAI', blurb: 'EU AI Act drafting demo · shelved', href: 'https://disclai.vercel.app' },
 ]
 
 function GrypsCase({ isLight }) {
@@ -1156,7 +1156,7 @@ function Work({ isLight }) {
             }}
           >
             <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: '9px', letterSpacing: '0.28em', textTransform: 'uppercase' }}>
-              Earlier Experiments &amp; Prototypes
+              Shelved experiments
             </span>
             <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: '10px', color: c.amber }}>{archivesOpen ? '−' : '+'}</span>
           </button>
@@ -1415,7 +1415,7 @@ export default function Portfolio({ theme = 'dark' }) {
               name: 'What is this site?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'A personal reskilling portfolio for Henrique Moreira (Espoo, Finland). The foundation is an international commercial career. GRYPS, Triangora and Morea are non-commercial prototypes that extend that experience. Earlier prototypes are Grantemia, Velu, Lycaon, DisclAI, and Iraun. Monopati is the study path. Machine-readable guidance: https://henriquemoreira.eu/llms.txt',
+                text: 'A personal reskilling portfolio for Henrique Moreira (Espoo, Finland). The foundation is an international commercial career. GRYPS, Triangora and Morea are non-commercial prototypes that extend that experience. Shelved learning prototypes are Velu, Grantemia, Iraun, Lycaon, and DisclAI. Monopati is the study path. Machine-readable guidance: https://henriquemoreira.eu/llms.txt',
               },
             },
             {
@@ -1439,7 +1439,7 @@ export default function Portfolio({ theme = 'dark' }) {
               name: 'Are the prototypes for sale?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'No. GRYPS, Triangora, Morea, and earlier learning prototypes are non-commercial research / skill demos. None are products for sale.',
+                text: 'No. GRYPS, Triangora, Morea, and shelved learning prototypes are non-commercial research / skill demos. None are products for sale.',
               },
             },
             {

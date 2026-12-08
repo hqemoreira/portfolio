@@ -249,7 +249,7 @@ export default function Cv({ theme = 'dark' }) {
             <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
               <strong style={{ color: c.ink }}>Morea:</strong> educational EU AI Act Article 4 Evidence Pack walkthrough (not a compliance service).{' '}
               <a href={MOREA_URL} style={{ color: c.amber }}>morea-pack.vercel.app</a>
-              {' · Earlier experiments: Grantemia, Velu, Lycaon, DisclAI, Iraun.'}
+              {' · Shelved: Velu, Grantemia, Iraun, Lycaon, DisclAI.'}
             </li>
           </ul>
         </section>
