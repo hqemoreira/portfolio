@@ -36,6 +36,9 @@ export function CaseShell({ theme = 'dark', children }) {
           <Link to="/work/bids" style={{ color: c.amber, fontFamily: "'JetBrains Mono', monospace", fontSize: '9px', letterSpacing: '0.16em', textDecoration: 'none' }}>
             Commercial case
           </Link>
+          <Link to="/work/commercial-path" style={{ color: c.amber, fontFamily: "'JetBrains Mono', monospace", fontSize: '9px', letterSpacing: '0.16em', textDecoration: 'none' }}>
+            Commercial Path
+          </Link>
           <Link to="/about" style={{ color: c.amber, fontFamily: "'JetBrains Mono', monospace", fontSize: '9px', letterSpacing: '0.16em', textDecoration: 'none' }}>
             About
           </Link>

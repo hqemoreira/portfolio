@@ -227,6 +227,80 @@ export const CONTACT_BODY =
 
 export const MONOPATI_LINK_LABEL = 'View study progress →'
 
+/** Homepage — professional expertise entry (not a prototype card). */
+export const COMMERCIAL_PATH_HOME = {
+  eyebrow: 'Commercial Expertise & Methodology',
+  title: 'Commercial Path',
+  body:
+    'An original commercial decision and execution framework developed from years of international industrial B2B sales management experience. It brings together practical commercial knowledge, strategic thinking and professional judgement into structured guidance for better commercial decisions and execution.',
+  cta: 'Explore Commercial Path',
+}
+
+/** Case page — /work/commercial-path */
+export const COMMERCIAL_PATH_CASE = {
+  eyebrow: 'Professional expertise · Methodology',
+  title: 'Commercial Path',
+  subline:
+    'International B2B Commercial Excellence — from customer understanding to profitable commercial execution. An original decision and execution framework, not a rigid rulebook.',
+  origin: {
+    label: 'Professional origin and background',
+    paras: [
+      'Commercial Path is the systematisation of professional experience built across years of international industrial B2B sales management — working with customers, markets, pricing, negotiations, channels and commercial performance in real operating conditions.',
+      'It is original professional work: accumulated commercial knowledge and judgement structured into a coherent methodology. It is not an institutional programme, an accredited course, a consultancy offering, or a product for sale.',
+    ],
+  },
+  challenges: {
+    label: 'Commercial challenges and knowledge areas',
+    paras: [
+      'International B2B work requires clear thinking under incomplete information: who is really in-market, what the buyer is comparing (including doing nothing), how value is understood across a committee, whether economics support a quote, and how execution and improvement actually happen.',
+    ],
+    items: [
+      'Commercial strategy and market intelligence',
+      'Customer and account management',
+      'Value proposition and solution selling',
+      'Pricing, commercial economics and negotiation',
+      'International trade and channel management',
+      'Sales execution and commercial excellence',
+      'Performance management and continuous improvement',
+      'Digital transformation and applied AI as process leverage — after the commercial problem is clear',
+    ],
+  },
+  methodology: {
+    label: 'Methodology — five stages',
+    paras: [
+      'The framework organises commercial work as a repeatable decision and execution path. Principles travel; application depends on customer, market, model, resources, objectives and constraints.',
+    ],
+    stages: ['UNDERSTAND', 'ASSESS', 'VALIDATE', 'EXECUTE', 'IMPROVE'],
+  },
+  demonstrates: {
+    label: 'What this work demonstrates',
+    items: [
+      'International B2B commercial expertise and professional judgement',
+      'Ability to turn lived commercial practice into structured method',
+      'Knowledge architecture: stages, disciplines, lessons and practical instruments designed for use',
+      'Digital knowledge-experience development — a private learning and decision-support environment built to hold the playbook',
+      'Clear separation between private professional methodology and any later educational selection for external audiences',
+    ],
+  },
+  purpose: {
+    label: 'Practical purpose and audiences',
+    paras: [
+      'Internally, Commercial Path is my complete professional playbook and working environment for commercial learning and decision support.',
+      'Separately, a curated educational selection may later support people without dedicated commercial expertise — founders, specialists moving into commercial roles, and technical or product professionals who need practical guidance. That external material is not the complete playbook and is not published from this case page.',
+    ],
+  },
+  limitations: {
+    label: 'Limitations and boundaries',
+    items: [
+      'Not a consultancy service, certification or accredited programme',
+      'Not a commercial product for sale; portfolio presentation is non-commercial / reskilling posture',
+      'Not a complete public release of the private methodology, lessons, assessments or working instruments',
+      'The private Commercial Path application remains offline and is not hosted or linked from this site',
+      'Examples used in the framework are illustrative or synthetic — not confidential employer or customer material',
+    ],
+  },
+}
+
 /** GRYPS hiring case — /work/gryps. Homepage stays frozen; depth lives here. */
 export const GRYPS_CASE = {
   eyebrow: 'Featured case study · Model v0.4',

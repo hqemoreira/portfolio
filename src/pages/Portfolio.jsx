@@ -26,6 +26,7 @@ import {
   MONOPATI_ONGOING,
   PROJECT_CONTRIBUTIONS,
   TRIANGORA_CAPTION,
+  COMMERCIAL_PATH_HOME,
 } from '../copy'
 import { GRYPS_ADVISOR, GRYPS_METHOD, MOREA_URL, TRIANGORA_URL, t } from '../theme'
 
@@ -1318,6 +1319,8 @@ function Contact({ isLight }) {
             <span style={{ color: c.quiet, opacity: 0.4 }}>·</span>
             <Link to="/terms" style={legalLink}>Terms</Link>
             <span style={{ color: c.quiet, opacity: 0.4 }}>·</span>
+            <Link to="/work/commercial-path" style={legalLink}>Commercial Path</Link>
+            <span style={{ color: c.quiet, opacity: 0.4 }}>·</span>
             <Link to="/work/gryps" style={legalLink}>GRYPS brief</Link>
           </div>
           <div style={{ fontFamily: "'Fraunces', serif", fontSize: '18px', fontStyle: 'italic', color: c.quiet }}>H·M</div>
@@ -1334,6 +1337,44 @@ function Contact({ isLight }) {
             Vite · React · React Router · Vercel
           </div>
         </div>
+      </RevealWrapper>
+    </Section>
+  )
+}
+
+function CommercialExpertise({ isLight }) {
+  const { phone } = useBreakpoint()
+  const c = t(isLight)
+  const home = COMMERCIAL_PATH_HOME
+  return (
+    <Section
+      id="commercial-expertise"
+      isLight={isLight}
+      style={{ textAlign: 'left', maxWidth: '1040px', paddingTop: phone ? 40 : 64, paddingBottom: phone ? 40 : 64 }}
+    >
+      <RevealWrapper>
+        <SectionEyebrow color={c.amber}>{home.eyebrow}</SectionEyebrow>
+        <h2
+          style={{
+            fontFamily: "'Fraunces', serif",
+            fontSize: 'clamp(28px, 3.8vw, 44px)',
+            fontWeight: 200,
+            fontStyle: 'italic',
+            color: c.ink,
+            lineHeight: 1.15,
+            letterSpacing: '-0.02em',
+            margin: '0 0 14px',
+            maxWidth: 720,
+          }}
+        >
+          {home.title}
+        </h2>
+        <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.7, color: c.body, margin: '0 0 18px', maxWidth: 680 }}>
+          {home.body}
+        </p>
+        <CtaGhost href="/work/commercial-path" color={c.amber} internal>
+          {home.cta} →
+        </CtaGhost>
       </RevealWrapper>
     </Section>
   )
@@ -1415,7 +1456,15 @@ export default function Portfolio({ theme = 'dark' }) {
               name: 'What is this site?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'A personal reskilling portfolio for Henrique Moreira (Espoo, Finland). The foundation is an international commercial career. GRYPS, Triangora and Morea are non-commercial prototypes that extend that experience. Shelved learning prototypes are Velu, Grantemia, Iraun, Lycaon, and DisclAI. Monopati is the study path. Machine-readable guidance: https://henriquemoreira.eu/llms.txt',
+                text: 'A personal reskilling portfolio for Henrique Moreira (Espoo, Finland). Commercial Path presents professional commercial expertise and methodology. GRYPS, Triangora and Morea are non-commercial applied-AI prototypes that extend that foundation. Shelved learning prototypes are Velu, Grantemia, Iraun, Lycaon, and DisclAI. Monopati is the study path. Machine-readable guidance: https://henriquemoreira.eu/llms.txt',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What is Commercial Path?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Commercial Path is an original commercial decision and execution framework developed from international industrial B2B sales management experience. It is professional expertise and methodology — not an applied-AI prototype. Brief: https://henriquemoreira.eu/work/commercial-path. The private working environment is not hosted on this site.',
               },
             },
             {
@@ -1467,6 +1516,7 @@ export default function Portfolio({ theme = 'dark' }) {
       <BgLayers isLight={isLight} />
       <Hero isLight={isLight} />
       <Capabilities isLight={isLight} />
+      <CommercialExpertise isLight={isLight} />
       <BidConcept isLight={isLight} />
       <Work isLight={isLight} />
       <AboutSection isLight={isLight} />

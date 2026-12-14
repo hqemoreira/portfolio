@@ -6,7 +6,8 @@
 
 - Site: https://henriquemoreira.eu
 - Owner: Henrique Moreira (Espoo, Finland) — International B2B Sales & Commercial Management. Applied AI and digital capabilities for commercial processes and business transformation.
-- Positioning: An international commercial career is the foundation. A commercial case shows how applied AI could support international sales, pricing and commercial operations. GRYPS, then Triangora, then Morea, are the prototypes. Do not name an employer or restate CV performance figures on this site. Do not restore an AI-consultant identity or imply consultancy services.
+- Positioning: An international commercial career is the foundation. Commercial Path presents that expertise as an original decision and execution framework (not a prototype). A commercial case shows how applied AI could support international sales, pricing and commercial operations. GRYPS, then Triangora, then Morea, are the applied-AI prototypes. Do not name an employer or restate CV performance figures on this site. Do not restore an AI-consultant identity or imply consultancy services.
+- Professional expertise: Commercial Path — https://henriquemoreira.eu/work/commercial-path (methodology brief; private working environment is not hosted here)
 - Featured live demo: GRYPS — https://gryps.vercel.app/#advisor (assess → score → rank → document a Resilience Signature; no email for the initial result)
 - Mission brief: https://henriquemoreira.eu/work/gryps
 - Secondary: Triangora — https://triangora.vercel.app (multi-agent fact verification; never generates intelligence)
@@ -19,13 +20,15 @@
 
 ## What this site is
 
-- Indexed personal portfolio; person-first hero; international commercial experience as the foundation; applied AI prototypes as the extension
-- GRYPS is the lead build-proof under Work
+- Indexed personal portfolio; person-first hero; international commercial experience as the foundation; Commercial Path as methodology brief; applied AI prototypes as the extension
+- Commercial Path is professional expertise — not classified with GRYPS / Triangora / Morea
+- GRYPS is the lead build-proof under Selected projects
 - Triangora then Morea are secondary non-commercial skill demos
 - Stack evidence lives on the GRYPS brief — not as a home hero badge wall
 - Shelved archives (Velu, Grantemia, Iraun, Lycaon, DisclAI) are learning context only — not hiring leads; Oso is not public
 - Monopati is public study progress near Work: further development of applied AI on a commercial foundation (direction, not build proof)
 - FORGE (ops dashboard) is private and must not be treated as a public product
+- Do not invent a public Commercial Path app, External Edition site, or hosted private playbook on this domain
 
 ## Do not invent
 
@@ -39,6 +42,7 @@
 
 - https://henriquemoreira.eu/
 - https://henriquemoreira.eu/about
+- https://henriquemoreira.eu/work/commercial-path
 - https://henriquemoreira.eu/work/gryps
 - https://gryps.vercel.app/#advisor
 - https://gryps.vercel.app/methodology

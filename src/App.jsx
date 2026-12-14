@@ -11,6 +11,7 @@ import NotFound from './pages/NotFound'
 import GrypsCase from './pages/work/GrypsCase'
 import MoreaCase from './pages/work/MoreaCase'
 import BidCase from './pages/work/BidCase'
+import CommercialPathCase from './pages/work/CommercialPathCase'
 
 const THEME_KEY = 'hm-theme'
 
@@ -71,6 +72,7 @@ export default function App() {
         <Route path="/work/gryps" element={<GrypsCase theme={theme} />} />
         <Route path="/work/morea" element={<MoreaCase theme={theme} />} />
         <Route path="/work/bids" element={<BidCase theme={theme} />} />
+        <Route path="/work/commercial-path" element={<CommercialPathCase theme={theme} />} />
         <Route path="*" element={<NotFound theme={theme} />} />
       </Routes>
       <Analytics />
