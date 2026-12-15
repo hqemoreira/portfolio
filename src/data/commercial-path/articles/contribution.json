@@ -1,0 +1,98 @@
+{
+  "id": "ext-art-contribution",
+  "slug": "contribution",
+  "kind": "article",
+  "title": "Price is not profit: check contribution before you discount",
+  "description": "Read selling price against loaded cost and commercial contribution — as decision support, not as accounting truth or a complete deal decision.",
+  "theme": "price-negotiate",
+  "audience": [
+    "Founders",
+    "SMB",
+    "Sellers",
+    "Consultants"
+  ],
+  "outcome": "An honest contribution sketch with sensitivity and an accept / reshape / reject call.",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "pricing",
+    "contribution",
+    "margin",
+    "economics"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-negotiation-prep",
+      "slug": "negotiation-prep",
+      "kind": "article",
+      "title": "Prepare to trade — don’t donate margin under pressure"
+    },
+    {
+      "id": "ext-art-quote-gates",
+      "slug": "quote-gates",
+      "kind": "article",
+      "title": "Should you quote at all?"
+    },
+    {
+      "id": "ext-ex-contribution",
+      "slug": "contribution-worksheet",
+      "kind": "exercise",
+      "title": "Landed-cost honesty worksheet"
+    },
+    {
+      "id": "ext-art-capability-to-value",
+      "slug": "capability-to-value",
+      "kind": "article",
+      "title": "Turn what you can do into value a buyer will defend"
+    }
+  ],
+  "body": {
+    "problem": "Teams celebrate list price and revenue while delivery, onboarding, support and channel take quietly erase contribution.",
+    "whyItMatters": "Growth without contribution is activity, not commercial success. Discounting before the stack is visible trains donation culture.",
+    "principles": [
+      {
+        "name": "Revenue ≠ profitable growth",
+        "text": "Higher volume at a broken unit contribution still destroys economics."
+      },
+      {
+        "name": "Loaded cost / cost-to-serve",
+        "text": "Beyond production: logistics, onboarding, support/warranty accrual, and often channel economics — whatever you actually incur."
+      },
+      {
+        "name": "Commercial contribution (decision-support)",
+        "text": "A practical construct: contribution = sell price − (COGS + delivery + onboard + support + price × channel%). Contribution margin % = contribution ÷ price. This is simplified commercial judgement — not a claim that accounting gross margin equals this figure."
+      },
+      {
+        "name": "Sensitivity before confidence",
+        "text": "If a small input swing flips the sign, you have a fragile spreadsheet — not a robust deal."
+      }
+    ],
+    "options": [
+      {
+        "label": "Full loaded-cost stack",
+        "when": "High cost-to-serve, channel complexity, or contested discount pressure",
+        "tradeOff": "Takes discipline to keep inputs honest"
+      },
+      {
+        "label": "Simple floor check",
+        "when": "Repeat SKU with known cost pattern",
+        "tradeOff": "May miss unusual delivery or support loads"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "Transparent teaching stack",
+      "text": "Teaching inputs only — not market evidence. Price 100; COGS 40; delivery 8; onboarding 5; support 7; channel 15%. Channel cut = 15. Loaded stack = 75. Contribution = 25 (25%). If support is understated by 10, contribution falls to 15 (15%). Still positive, less robust. Do not treat 25% as statutory gross margin."
+    },
+    "mistakes": [
+      "Calling contribution “gross margin” without reconciliation",
+      "COGS-only pricing conversations",
+      "Discounting before the stack is visible",
+      "Treating a green contribution as automatic pursue"
+    ],
+    "whenToAdapt": "Detailed models help under pressure or channel complexity. Avoid fake decimal precision. A positive contribution is evidence for a decision — not the whole decision (access, strategy and capacity still matter).",
+    "takeaway": "Loaded cost makes contribution honest. Assumptions deserve equal billing with the output number.",
+    "nextAction": "Complete the contribution worksheet on one anonymised unit offer. Decide accept / reshape / reject and name one non-economic Unknown still open."
+  }
+}

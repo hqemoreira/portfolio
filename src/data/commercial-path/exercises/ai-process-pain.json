@@ -1,0 +1,71 @@
+{
+  "id": "ext-ex-ai-process-pain",
+  "slug": "ai-process-pain",
+  "kind": "exercise",
+  "title": "Name the step, outcome and proof",
+  "description": "Before any tool or AI discussion, name the process step, intended outcome and how you would know it improved.",
+  "theme": "digital-ai",
+  "audience": [
+    "Founders",
+    "Tech leaders",
+    "SMB operators"
+  ],
+  "outcome": "Named step + outcome + proof + next validation — tool choice deferred until diagnosis holds.",
+  "time": "10–15 min",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "process",
+    "AI",
+    "worksheet"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-process-before-tools",
+      "slug": "process-before-tools",
+      "kind": "article",
+      "title": "Diagnose the process before you buy the tool"
+    },
+    {
+      "id": "ext-art-choose-ai-levers",
+      "slug": "choose-ai-levers",
+      "kind": "article",
+      "title": "Digitalise, automate, assist — or keep it human?"
+    }
+  ],
+  "body": {
+    "purpose": "Stop tool-first theatre. Prove you can name the pain before selecting a lever.",
+    "steps": [
+      "Name one commercial process step (not a vendor category).",
+      "Who participates and what handovers exist?",
+      "What outcome should improve if the change works?",
+      "What proof (baseline + after) would show improvement?",
+      "Choose: do nothing / simplify / redesign / digitalise / investigate further — and one validation action. Do not pick a product yet."
+    ],
+    "fields": [
+      {
+        "id": "step",
+        "label": "Process step"
+      },
+      {
+        "id": "people",
+        "label": "Participants and handovers"
+      },
+      {
+        "id": "outcome",
+        "label": "Intended outcome"
+      },
+      {
+        "id": "proof",
+        "label": "Baseline and proof of improvement"
+      },
+      {
+        "id": "direction",
+        "label": "Direction + validation action"
+      }
+    ],
+    "output": "Diagnosis fragment ready for lever choice — or an explicit stop.",
+    "tip": "If you cannot name proof, you are not ready to buy a tool."
+  }
+}

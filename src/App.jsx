@@ -12,6 +12,10 @@ import GrypsCase from './pages/work/GrypsCase'
 import MoreaCase from './pages/work/MoreaCase'
 import BidCase from './pages/work/BidCase'
 import CommercialPathCase from './pages/work/CommercialPathCase'
+import CommercialPathHub from './pages/commercial-path/CommercialPathHub'
+import CommercialPathTheme from './pages/commercial-path/CommercialPathTheme'
+import CommercialPathArticle from './pages/commercial-path/CommercialPathArticle'
+import CommercialPathExercise from './pages/commercial-path/CommercialPathExercise'
 
 const THEME_KEY = 'hm-theme'
 
@@ -73,6 +77,10 @@ export default function App() {
         <Route path="/work/morea" element={<MoreaCase theme={theme} />} />
         <Route path="/work/bids" element={<BidCase theme={theme} />} />
         <Route path="/work/commercial-path" element={<CommercialPathCase theme={theme} />} />
+        <Route path="/commercial-path" element={<CommercialPathHub theme={theme} />} />
+        <Route path="/commercial-path/themes/:themeId" element={<CommercialPathTheme theme={theme} />} />
+        <Route path="/commercial-path/articles/:slug" element={<CommercialPathArticle theme={theme} />} />
+        <Route path="/commercial-path/exercises/:slug" element={<CommercialPathExercise theme={theme} />} />
         <Route path="*" element={<NotFound theme={theme} />} />
       </Routes>
       <Analytics />

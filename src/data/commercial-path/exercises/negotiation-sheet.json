@@ -1,0 +1,105 @@
+{
+  "id": "ext-ex-negotiation-sheet",
+  "slug": "negotiation-sheet",
+  "kind": "exercise",
+  "title": "Negotiation prep sheet",
+  "description": "Define positions, interests, trades and walk-away conditions before the meeting.",
+  "theme": "price-negotiate",
+  "audience": [
+    "Sellers",
+    "Founders",
+    "Consultants"
+  ],
+  "outcome": "Completed prep sheet with anti-donation trades.",
+  "time": "20–30 min",
+  "version": 2,
+  "updated": "2026-12-14",
+  "tags": [
+    "negotiation",
+    "worksheet"
+  ],
+  "pairedWith": {
+    "id": "ext-art-negotiation-prep",
+    "slug": "negotiation-prep",
+    "kind": "article",
+    "title": "Prepare to trade — don’t donate margin under pressure"
+  },
+  "related": [
+    {
+      "id": "ext-art-negotiation-prep",
+      "slug": "negotiation-prep",
+      "kind": "article",
+      "title": "Prepare to trade — don’t donate margin under pressure"
+    },
+    {
+      "id": "ext-ex-contribution",
+      "slug": "contribution-worksheet",
+      "kind": "exercise",
+      "title": "Landed-cost honesty worksheet"
+    },
+    {
+      "id": "ext-art-quote-gates",
+      "slug": "quote-gates",
+      "kind": "article",
+      "title": "Should you quote at all?"
+    }
+  ],
+  "body": {
+    "purpose": "Walk into commercial conversations prepared to trade — not donate under pressure.",
+    "steps": [
+      "Confirm the conversation is earned (quote conditions clear enough).",
+      "Write five distinct lines: opening; target; acceptable package; economic floor; walk-away conditions.",
+      "Map their interests and yours; alternatives; authority; open questions still unanswered.",
+      "List at least three trades with required returns. Strike donations.",
+      "Note who can approve what. Set hold / reframe / pause / decline triggers."
+    ],
+    "fields": [
+      {
+        "id": "objective",
+        "label": "Desired agreement"
+      },
+      {
+        "id": "opening",
+        "label": "Opening position"
+      },
+      {
+        "id": "target",
+        "label": "Target outcome"
+      },
+      {
+        "id": "acceptable",
+        "label": "Acceptable package"
+      },
+      {
+        "id": "floor",
+        "label": "Economic floor (from a contribution sketch)"
+      },
+      {
+        "id": "walkaway",
+        "label": "Walk-away conditions"
+      },
+      {
+        "id": "interests",
+        "label": "Their interests · your interests"
+      },
+      {
+        "id": "alternatives",
+        "label": "Their alternatives · yours"
+      },
+      {
+        "id": "trades",
+        "label": "Trades with required returns"
+      },
+      {
+        "id": "authority",
+        "label": "Authority limits and triggers"
+      },
+      {
+        "id": "openQs",
+        "label": "Open questions still unanswered"
+      }
+    ],
+    "output": "Prep sheet to use before the call — not after the donation.",
+    "tip": "Example shape: opening = hold list with a scoped trial; target = modest term plus volume; acceptable = small price move only with certainty and paid onboarding; floor = contribution guardrail above break-even; walk-away = no package clears the floor and no explicit strategic exception. Break-even is not automatically your working floor."
+  }
+}

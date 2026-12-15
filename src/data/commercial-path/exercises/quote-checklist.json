@@ -1,0 +1,82 @@
+{
+  "id": "ext-ex-quote-checklist",
+  "slug": "quote-checklist",
+  "kind": "exercise",
+  "title": "Three conditions before you send a quote",
+  "description": "Write and speak three conditions that must be true before numbers leave the building.",
+  "theme": "price-negotiate",
+  "audience": [
+    "Founders",
+    "SMB",
+    "Sellers",
+    "Specialists"
+  ],
+  "outcome": "Three spoken conditions + proceed / clarify / defer / decline decision.",
+  "time": "8–12 min",
+  "version": 2,
+  "updated": "2026-12-14",
+  "tags": [
+    "qualification",
+    "quoting",
+    "worksheet"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-quote-gates",
+      "slug": "quote-gates",
+      "kind": "article",
+      "title": "Should you quote at all?"
+    },
+    {
+      "id": "ext-art-market-vs-opportunity",
+      "slug": "market-vs-opportunity",
+      "kind": "article",
+      "title": "Big markets are not the same as real opportunities"
+    },
+    {
+      "id": "ext-ex-negotiation-sheet",
+      "slug": "negotiation-sheet",
+      "kind": "exercise",
+      "title": "Negotiation prep sheet"
+    }
+  ],
+  "body": {
+    "purpose": "Protect capacity and contribution. Practice saying conditions aloud before custom quoting.",
+    "steps": [
+      "Paste the quote request in the buyer’s words.",
+      "Draft three conditions appropriate to this offer class (e.g. decision owner visible; success criteria clear; contribution not obviously broken).",
+      "Mark each condition met / unmet / still open.",
+      "Decide: proceed / clarify / reframe / defer / decline.",
+      "Write the unpaid work you will not do. Say the three conditions aloud once."
+    ],
+    "fields": [
+      {
+        "id": "ask",
+        "label": "The ask (buyer’s words)"
+      },
+      {
+        "id": "gate1",
+        "label": "Condition 1 + status (met / unmet / still open)"
+      },
+      {
+        "id": "gate2",
+        "label": "Condition 2 + status"
+      },
+      {
+        "id": "gate3",
+        "label": "Condition 3 + status"
+      },
+      {
+        "id": "decision",
+        "label": "Commercial move"
+      },
+      {
+        "id": "stop",
+        "label": "Unpaid work you will not do"
+      }
+    ],
+    "output": "A short qualification checklist you can reuse on the next inbound request.",
+    "tip": "Repeat SKUs with clear buyers may use lighter conditions. Ambiguous packages should not inherit “always quote fast” culture."
+  }
+}

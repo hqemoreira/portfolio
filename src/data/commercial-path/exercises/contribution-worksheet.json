@@ -1,0 +1,78 @@
+{
+  "id": "ext-ex-contribution",
+  "slug": "contribution-worksheet",
+  "kind": "exercise",
+  "title": "Landed-cost honesty worksheet",
+  "description": "Compute commercial contribution after loaded costs and channel take — with assumptions visible.",
+  "theme": "price-negotiate",
+  "audience": [
+    "Founders",
+    "SMB",
+    "Sellers"
+  ],
+  "outcome": "Contribution and margin % with sensitivity and accept / reshape / reject.",
+  "time": "15–20 min",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "pricing",
+    "contribution",
+    "worksheet"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-contribution",
+      "slug": "contribution",
+      "kind": "article",
+      "title": "Price is not profit: check contribution before you discount"
+    },
+    {
+      "id": "ext-art-negotiation-prep",
+      "slug": "negotiation-prep",
+      "kind": "article",
+      "title": "Prepare to trade — don’t donate margin under pressure"
+    },
+    {
+      "id": "ext-ex-negotiation-sheet",
+      "slug": "negotiation-sheet",
+      "kind": "exercise",
+      "title": "Negotiation prep sheet"
+    }
+  ],
+  "body": {
+    "purpose": "Make discount conversations honest. Supports judgement — not a pricing prediction or statutory margin.",
+    "formula": "contribution = price − (COGS + delivery + onboard + support + price × channel%). margin% = contribution ÷ price.",
+    "steps": [
+      "Mark inputs illustrative or real. Name the unit of analysis (SKU, quote line, package).",
+      "Enter price, COGS, delivery, onboarding, support accrual, channel %.",
+      "List one cost you usually forget. Note what this model excludes (FX, duties, working capital, overhead allocation, etc.).",
+      "Calculate contribution and %. Change one input; note the swing.",
+      "Decide accept / reshape / reject. Name one non-economic Unknown still open."
+    ],
+    "fields": [
+      {
+        "id": "unit",
+        "label": "Unit of analysis · illustrative or real"
+      },
+      {
+        "id": "inputs",
+        "label": "Price · COGS · delivery · onboard · support · channel %"
+      },
+      {
+        "id": "forgotten",
+        "label": "Cost you usually forget · exclusions"
+      },
+      {
+        "id": "result",
+        "label": "Contribution · margin % · sensitivity note"
+      },
+      {
+        "id": "decision",
+        "label": "Accept / reshape / reject + open Unknown"
+      }
+    ],
+    "output": "Economics sheet you can bring into quote and negotiation prep.",
+    "tip": "Do not report this figure as accounting gross margin without reconciling to your chart of accounts."
+  }
+}

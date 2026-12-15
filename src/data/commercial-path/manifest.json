@@ -1,0 +1,273 @@
+{
+  "app": "commercial-path-external-edition",
+  "collectionId": "external-edition-1.0",
+  "collectionVersion": "1.0",
+  "publishedAt": "2026-12-14T16:41:28.177Z",
+  "publishedCount": 16,
+  "allowlist": [
+    "ext-art-do-nothing",
+    "ext-art-customer-problems",
+    "ext-art-market-vs-opportunity",
+    "ext-art-capability-to-value",
+    "ext-art-stakeholder-value",
+    "ext-art-contribution",
+    "ext-art-quote-gates",
+    "ext-art-negotiation-prep",
+    "ext-art-process-before-tools",
+    "ext-art-choose-ai-levers",
+    "ext-ex-substitute-map",
+    "ext-ex-value-sentence",
+    "ext-ex-quote-checklist",
+    "ext-ex-contribution",
+    "ext-ex-negotiation-sheet",
+    "ext-ex-ai-process-pain"
+  ],
+  "identity": {
+    "brand": "COMMERCIAL PATH",
+    "descriptor": "International B2B Commercial Excellence",
+    "promise": "Practical guidance for better sales, smarter go-to-market decisions and sustainable commercial growth.",
+    "principle": "A commercial decision and execution framework—not a rulebook. Principles travel; application depends on customer, market, model, resources, objectives and constraints."
+  },
+  "themes": [
+    {
+      "id": "market-customers",
+      "primary": true,
+      "supporting": false,
+      "title": "Understand Your Market & Customers",
+      "blurb": "Market and customer needs, problems and opportunities, competitive alternatives, segmentation and buying stakeholders.",
+      "articleCount": 3,
+      "exerciseCount": 1,
+      "hasDirectCoverage": true,
+      "adjacentOnly": false
+    },
+    {
+      "id": "value-proposition",
+      "primary": true,
+      "supporting": false,
+      "title": "Build a Compelling Value Proposition",
+      "blurb": "Translate capabilities into customer value, map stakeholder priorities, connect claims to evidence.",
+      "articleCount": 2,
+      "exerciseCount": 1,
+      "hasDirectCoverage": true,
+      "adjacentOnly": false
+    },
+    {
+      "id": "sales-gtm",
+      "primary": true,
+      "supporting": false,
+      "title": "Develop Your Sales & Go-to-Market Approach",
+      "blurb": "Choose how you sell, where customers reach you, and how attention is spent. Selective in Edition 1.0 — dedicated articles for this theme are planned for a later pack; related quoting and negotiation guidance currently lives under Price, Negotiate & Win Business.",
+      "articleCount": 0,
+      "exerciseCount": 0,
+      "hasDirectCoverage": false,
+      "adjacentOnly": true
+    },
+    {
+      "id": "price-negotiate",
+      "primary": true,
+      "supporting": false,
+      "title": "Price, Negotiate & Win Business",
+      "blurb": "Contribution and commercial economics, quote qualification, negotiation preparation and sustainable trade-offs.",
+      "articleCount": 3,
+      "exerciseCount": 3,
+      "hasDirectCoverage": true,
+      "adjacentOnly": false
+    },
+    {
+      "id": "performance",
+      "primary": false,
+      "supporting": true,
+      "title": "Improve Your Commercial Performance",
+      "blurb": "Supporting topic — light coverage planned; not a primary Edition 1.0 bank.",
+      "articleCount": 0,
+      "exerciseCount": 0,
+      "hasDirectCoverage": false,
+      "adjacentOnly": false
+    },
+    {
+      "id": "digital-ai",
+      "primary": false,
+      "supporting": true,
+      "title": "Use Digital Tools & AI Intelligently",
+      "blurb": "Supporting articles that improve commercial process diagnosis and lever choice.",
+      "articleCount": 2,
+      "exerciseCount": 1,
+      "hasDirectCoverage": true,
+      "adjacentOnly": false
+    }
+  ],
+  "theme3Adjacent": [
+    {
+      "id": "ext-art-quote-gates",
+      "slug": "quote-gates",
+      "kind": "article",
+      "title": "Should you quote at all?",
+      "theme": "price-negotiate",
+      "reason": "Qualify before deep selling"
+    },
+    {
+      "id": "ext-ex-quote-checklist",
+      "slug": "quote-checklist",
+      "kind": "exercise",
+      "title": "Three conditions before you send a quote",
+      "theme": "price-negotiate",
+      "reason": "Qualify before deep selling"
+    },
+    {
+      "id": "ext-art-customer-problems",
+      "slug": "customer-problems",
+      "kind": "article",
+      "title": "Stop solving the request — find the commercial problem",
+      "theme": "market-customers",
+      "reason": "Understand the customer before pitching"
+    },
+    {
+      "id": "ext-art-do-nothing",
+      "slug": "do-nothing",
+      "kind": "article",
+      "title": "Your real competitor might be “do nothing”",
+      "theme": "market-customers",
+      "reason": "Understand the customer before pitching"
+    },
+    {
+      "id": "ext-ex-substitute-map",
+      "slug": "substitute-map",
+      "kind": "exercise",
+      "title": "Map substitutes including do nothing",
+      "theme": "market-customers",
+      "reason": "Understand the customer before pitching"
+    },
+    {
+      "id": "ext-art-capability-to-value",
+      "slug": "capability-to-value",
+      "kind": "article",
+      "title": "Turn what you can do into value a buyer will defend",
+      "theme": "value-proposition",
+      "reason": "Shape the value claim before motion"
+    },
+    {
+      "id": "ext-ex-value-sentence",
+      "slug": "value-sentence",
+      "kind": "exercise",
+      "title": "Value sentence stress test",
+      "theme": "value-proposition",
+      "reason": "Shape the value claim before motion"
+    }
+  ],
+  "articles": [
+    {
+      "id": "ext-art-market-vs-opportunity",
+      "slug": "market-vs-opportunity",
+      "title": "Big markets are not the same as real opportunities",
+      "theme": "market-customers",
+      "version": 2
+    },
+    {
+      "id": "ext-art-do-nothing",
+      "slug": "do-nothing",
+      "title": "Your real competitor might be “do nothing”",
+      "theme": "market-customers",
+      "version": 1
+    },
+    {
+      "id": "ext-art-customer-problems",
+      "slug": "customer-problems",
+      "title": "Stop solving the request — find the commercial problem",
+      "theme": "market-customers",
+      "version": 2
+    },
+    {
+      "id": "ext-art-capability-to-value",
+      "slug": "capability-to-value",
+      "title": "Turn what you can do into value a buyer will defend",
+      "theme": "value-proposition",
+      "version": 1
+    },
+    {
+      "id": "ext-art-stakeholder-value",
+      "slug": "stakeholder-value",
+      "title": "Different people buy for different reasons",
+      "theme": "value-proposition",
+      "version": 2
+    },
+    {
+      "id": "ext-art-contribution",
+      "slug": "contribution",
+      "title": "Price is not profit: check contribution before you discount",
+      "theme": "price-negotiate",
+      "version": 1
+    },
+    {
+      "id": "ext-art-quote-gates",
+      "slug": "quote-gates",
+      "title": "Should you quote at all?",
+      "theme": "price-negotiate",
+      "version": 1
+    },
+    {
+      "id": "ext-art-negotiation-prep",
+      "slug": "negotiation-prep",
+      "title": "Prepare to trade — don’t donate margin under pressure",
+      "theme": "price-negotiate",
+      "version": 1
+    },
+    {
+      "id": "ext-art-process-before-tools",
+      "slug": "process-before-tools",
+      "title": "Diagnose the process before you buy the tool",
+      "theme": "digital-ai",
+      "version": 2
+    },
+    {
+      "id": "ext-art-choose-ai-levers",
+      "slug": "choose-ai-levers",
+      "title": "Digitalise, automate, assist — or keep it human?",
+      "theme": "digital-ai",
+      "version": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ext-ex-value-sentence",
+      "slug": "value-sentence",
+      "title": "Value sentence stress test",
+      "theme": "value-proposition",
+      "version": 1
+    },
+    {
+      "id": "ext-ex-substitute-map",
+      "slug": "substitute-map",
+      "title": "Map substitutes including do nothing",
+      "theme": "market-customers",
+      "version": 1
+    },
+    {
+      "id": "ext-ex-quote-checklist",
+      "slug": "quote-checklist",
+      "title": "Three conditions before you send a quote",
+      "theme": "price-negotiate",
+      "version": 2
+    },
+    {
+      "id": "ext-ex-negotiation-sheet",
+      "slug": "negotiation-sheet",
+      "title": "Negotiation prep sheet",
+      "theme": "price-negotiate",
+      "version": 2
+    },
+    {
+      "id": "ext-ex-contribution",
+      "slug": "contribution-worksheet",
+      "title": "Landed-cost honesty worksheet",
+      "theme": "price-negotiate",
+      "version": 1
+    },
+    {
+      "id": "ext-ex-ai-process-pain",
+      "slug": "ai-process-pain",
+      "title": "Name the step, outcome and proof",
+      "theme": "digital-ai",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ext-ex-substitute-map",
+  "slug": "substitute-map",
+  "kind": "exercise",
+  "title": "Map substitutes including do nothing",
+  "description": "List what the buyer might actually do instead of choosing you — including delay and inaction.",
+  "theme": "market-customers",
+  "audience": [
+    "Founders",
+    "SMB",
+    "Sellers",
+    "Product"
+  ],
+  "outcome": "A substitute map with buyer logic and proof implications.",
+  "time": "15–20 min",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "competition",
+    "worksheet"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-do-nothing",
+      "slug": "do-nothing",
+      "kind": "article",
+      "title": "Your real competitor might be “do nothing”"
+    },
+    {
+      "id": "ext-art-capability-to-value",
+      "slug": "capability-to-value",
+      "kind": "article",
+      "title": "Turn what you can do into value a buyer will defend"
+    },
+    {
+      "id": "ext-ex-value-sentence",
+      "slug": "value-sentence",
+      "kind": "exercise",
+      "title": "Value sentence stress test"
+    }
+  ],
+  "body": {
+    "purpose": "Stop competitor tunnel vision. Design proof against the real comparison set.",
+    "steps": [
+      "Pick one offering and one buyer type.",
+      "List at least six alternatives, including do nothing / delay and one internal option.",
+      "For each: buyer logic (cost, risk, time, disruption, political ease).",
+      "Note evidence needed to beat each path.",
+      "Star the strongest alternative. Adjust value and pursuit against that path first."
+    ],
+    "fields": [
+      {
+        "id": "offer",
+        "label": "Offering and buyer type"
+      },
+      {
+        "id": "alts",
+        "label": "Alternatives (include do nothing)"
+      },
+      {
+        "id": "logic",
+        "label": "Buyer logic per alternative"
+      },
+      {
+        "id": "proof",
+        "label": "Evidence needed per alternative"
+      },
+      {
+        "id": "strongest",
+        "label": "Strongest alternative and implication"
+      }
+    ],
+    "output": "Substitute map ready to inform value claims and pursuit intensity.",
+    "tip": "If you have no direct rival, say so — still map workarounds and inaction."
+  }
+}

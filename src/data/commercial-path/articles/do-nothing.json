@@ -1,0 +1,88 @@
+{
+  "id": "ext-art-do-nothing",
+  "slug": "do-nothing",
+  "kind": "article",
+  "title": "Your real competitor might be “do nothing”",
+  "description": "Map what buyers actually compare you against — rivals, workarounds, internal options, inertia and doing nothing.",
+  "theme": "market-customers",
+  "audience": [
+    "Founders",
+    "SMB",
+    "Technical / product professionals",
+    "Consultants"
+  ],
+  "outcome": "A substitute map including do nothing, with proof implications for value and pursuit.",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "competition",
+    "substitutes",
+    "inertia",
+    "value"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-market-vs-opportunity",
+      "slug": "market-vs-opportunity",
+      "kind": "article",
+      "title": "Big markets are not the same as real opportunities"
+    },
+    {
+      "id": "ext-art-capability-to-value",
+      "slug": "capability-to-value",
+      "kind": "article",
+      "title": "Turn what you can do into value a buyer will defend"
+    },
+    {
+      "id": "ext-ex-substitute-map",
+      "slug": "substitute-map",
+      "kind": "exercise",
+      "title": "Map substitutes including do nothing"
+    }
+  ],
+  "body": {
+    "problem": "Competitive slides list three logos. Buyers compare you to delay, status quo suppliers, thinner alternatives, in-house fixes — and simply doing nothing this budget cycle.",
+    "whyItMatters": "If your value and price story ignores deferral and switching pain, it will not survive a sceptical committee — even when your offering is technically strong.",
+    "principles": [
+      {
+        "name": "The real comparison set",
+        "text": "Direct and indirect rivals, alternative approaches, internal builds, switching cost, inertia, and doing nothing."
+      },
+      {
+        "name": "Technical superiority ≠ commercial preference",
+        "text": "A better specification can lose to lower switching pain, lower risk, or deferred spend."
+      },
+      {
+        "name": "No logo does not mean no competition",
+        "text": "Absence of a neat head-to-head rival often means do nothing or workaround is the strongest alternative."
+      }
+    ],
+    "options": [
+      {
+        "label": "Alternative-centric map",
+        "when": "Inertia and workarounds dominate buyer language",
+        "tradeOff": "Less tidy than a vendor matrix"
+      },
+      {
+        "label": "Head-to-head feature matrix",
+        "when": "Named vendors dominate the buyer’s vocabulary",
+        "tradeOff": "Can miss deferral and in-house options"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "Specialty offer vs incumbent, import and delay",
+      "text": "A specialty grade claims better runnability. Purchasing can keep the incumbent, trial a cheaper import, fund a minor in-house tweak, or defer any change until next year. The “competitor” is not only the import. Doing nothing preserves risk and workload for the buyer — and often wins."
+    },
+    "mistakes": [
+      "Competitor slides that omit do nothing and delay",
+      "Declaring “no competition” because logos are absent",
+      "Ignoring switching cost and operational disruption",
+      "Treating feature superiority as a complete commercial argument"
+    ],
+    "whenToAdapt": "Use vendor matrices when head-to-head bake-offs are real. Prefer alternative maps when the likely loss reason is deferral, status quo or internal workaround.",
+    "takeaway": "Ask what the buyer will do if they reject you this quarter — that is your competition.",
+    "nextAction": "Complete the substitute map exercise for one offering and buyer type. Design proof against the strongest alternative first."
+  }
+}

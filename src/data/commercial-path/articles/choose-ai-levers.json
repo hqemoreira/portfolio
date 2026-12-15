@@ -1,0 +1,91 @@
+{
+  "id": "ext-art-choose-ai-levers",
+  "slug": "choose-ai-levers",
+  "kind": "article",
+  "title": "Digitalise, automate, assist — or keep it human?",
+  "description": "Choose the right improvement lever for a diagnosed process — without making AI the default or removing accountability from consequential decisions.",
+  "theme": "digital-ai",
+  "audience": [
+    "Founders",
+    "Tech / product leaders",
+    "SMB operators"
+  ],
+  "outcome": "A lever choice with alternatives, verification path and what stays human.",
+  "version": 2,
+  "updated": "2026-12-14",
+  "tags": [
+    "AI",
+    "automation",
+    "digitalisation",
+    "judgement"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-process-before-tools",
+      "slug": "process-before-tools",
+      "kind": "article",
+      "title": "Diagnose the process before you buy the tool"
+    },
+    {
+      "id": "ext-ex-ai-process-pain",
+      "slug": "ai-process-pain",
+      "kind": "exercise",
+      "title": "Name the step, outcome and proof"
+    }
+  ],
+  "body": {
+    "problem": "Complete a process diagnosis first (name the step, outcome and proof). After — or instead of — that diagnosis, teams often leap to AI. Digitalisation, automation and AI assistance are different levers — not maturity levels.",
+    "whyItMatters": "Wrong levers create false confidence, brittle workflows and accountability gaps on price, forecast and walk-away decisions.",
+    "principles": [
+      {
+        "name": "Four levers, not a ladder",
+        "text": "Digitalise (access/use information) · Automate (defined workflows) · AI-assist (analysis/synthesis/prep) · Human decide (accountability)."
+      },
+      {
+        "name": "Assist ≠ decide",
+        "text": "AI may draft, classify or summarise. Commitments on price, forecast, walk-away, partner terms and account exit remain human."
+      },
+      {
+        "name": "Data quality gates tooling",
+        "text": "Incomplete fields and disagreed definitions make automation and AI “insight” into nonsense."
+      }
+    ],
+    "options": [
+      {
+        "label": "Automate a defined path",
+        "when": "Stable rules, high volume, low judgement",
+        "tradeOff": "Build and maintenance cost; exception handling"
+      },
+      {
+        "label": "AI-assist with verification",
+        "when": "Synthesis/prep with a clear human edit step",
+        "tradeOff": "Verification load; hallucination risk"
+      },
+      {
+        "label": "Improve data / simplify first",
+        "when": "Definitions disagree or fields are incomplete",
+        "tradeOff": "Delayed tooling theatre"
+      },
+      {
+        "label": "Keep human decision",
+        "when": "Consequential commercial commitments",
+        "tradeOff": "Less “model decided” speed theatre"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "Forecast pack prep vs commit call",
+      "text": "An analyst spends hours assembling a forecast pack; leadership sets commit messaging in a short call. AI-assisted pack assembly with verification can help. Commit bands stay human. Defer “AI decides the forecast”."
+    },
+    "mistakes": [
+      "AI for its own sake",
+      "Assuming AI outputs are accurate",
+      "Using AI where a simple rule or process fix suffices",
+      "Removing human accountability from consequential decisions"
+    ],
+    "whenToAdapt": "AI-assisted synthesis helps with verification and clear human keep. Prefer a simple rule when the path is deterministic. Technical feasibility is not commercial value.",
+    "takeaway": "Choose the smallest sufficient lever. Ask what decision remains human if the tool works perfectly.",
+    "nextAction": "From one diagnosed step, choose: do nothing / simplify / improve data / digitalise / automate / AI-assist / combine / defer. If AI-assist, write verification and what stays human."
+  }
+}

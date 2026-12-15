@@ -1,0 +1,104 @@
+{
+  "id": "ext-art-negotiation-prep",
+  "slug": "negotiation-prep",
+  "kind": "article",
+  "title": "Prepare to trade — don’t donate margin under pressure",
+  "description": "Enter commercial conversations with objectives, distinct positions and reciprocal trades — not only a hoped-for price.",
+  "theme": "price-negotiate",
+  "audience": [
+    "Founders",
+    "SMB",
+    "Sellers",
+    "Consultants"
+  ],
+  "outcome": "A prep sheet: five positions, trade ladder, walk-away conditions.",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "negotiation",
+    "trades",
+    "contribution",
+    "boundaries"
+  ],
+  "pairedWith": {
+    "id": "ext-ex-negotiation-sheet",
+    "slug": "negotiation-sheet",
+    "kind": "exercise",
+    "title": "Negotiation prep sheet"
+  },
+  "related": [
+    {
+      "id": "ext-ex-negotiation-sheet",
+      "slug": "negotiation-sheet",
+      "kind": "exercise",
+      "title": "Negotiation prep sheet"
+    },
+    {
+      "id": "ext-art-contribution",
+      "slug": "contribution",
+      "kind": "article",
+      "title": "Price is not profit: check contribution before you discount"
+    },
+    {
+      "id": "ext-art-quote-gates",
+      "slug": "quote-gates",
+      "kind": "article",
+      "title": "Should you quote at all?"
+    },
+    {
+      "id": "ext-ex-contribution",
+      "slug": "contribution-worksheet",
+      "kind": "exercise",
+      "title": "Landed-cost honesty worksheet"
+    }
+  ],
+  "body": {
+    "problem": "Teams enter the room with only a hoped-for price — then donate margin under heat.",
+    "whyItMatters": "Unplanned discounts train buyers that pressure works, destroy contribution, and weaken future boundaries.",
+    "principles": [
+      {
+        "name": "Five related, non-identical positions",
+        "text": "Opening ≠ target ≠ acceptable package ≠ economic floor ≠ walk-away conditions. Collapsing them into one “floor” destroys judgement."
+      },
+      {
+        "name": "Concession vs trade",
+        "text": "A concession gives something up. A trade exchanges value for value — price, volume, term, payment, delivery, scope, service, risk or commitment."
+      },
+      {
+        "name": "Import economics honestly",
+        "text": "Use a contribution sketch as evidence for the economic floor. Break-even is only the arithmetic limit; the working floor is a guardrail you set above it."
+      }
+    ],
+    "options": [
+      {
+        "label": "Full trade ladder",
+        "when": "Material deal value or contested discount pressure",
+        "tradeOff": "Prep time"
+      },
+      {
+        "label": "Simple hold / reshape / walk rules",
+        "when": "Smaller, familiar negotiations",
+        "tradeOff": "Less nuance under surprise asks"
+      },
+      {
+        "label": "Strategic exception with named option value",
+        "when": "Rare logo or platform deals with explicit executive approval",
+        "tradeOff": "Easy to abuse as “win the logo first”"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "−12% ask vs working floor",
+      "text": "Teaching inputs (same stack as the contribution article): list 100, contribution 25 (25%). At −12% (price 88), contribution is 14.8 (16.8%) — still positive, but about 41% less per unit. Arithmetic break-even is roughly 70.59. A working floor of contribution ≥ 20 means −12% with nothing back fails the guardrail even though it is above break-even. Offer a trade (e.g. modest price move with volume certainty and paid onboarding) or pause/walk."
+    },
+    "mistakes": [
+      "Collapsing opening, target and floor into one number",
+      "Inventing the floor under pressure",
+      "Discounting without a required return",
+      "Treating walk-away as theatre rather than a prepared condition"
+    ],
+    "whenToAdapt": "Meeting in the middle on price can make sense for rare strategic options with explicit approval. Default culture should be trade, reshape, pause or walk — not donate.",
+    "takeaway": "Trades beat donations. Walking away can be sound commercial judgement.",
+    "nextAction": "Fill the negotiation prep sheet before your next commercial call. Mark any price-only ask with nothing back as a donation and remove it."
+  }
+}

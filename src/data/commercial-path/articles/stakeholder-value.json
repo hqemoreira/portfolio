@@ -1,0 +1,92 @@
+{
+  "id": "ext-art-stakeholder-value",
+  "slug": "stakeholder-value",
+  "kind": "article",
+  "title": "Different people buy for different reasons",
+  "description": "See how economic, technical, operational, procurement and management stakeholders evaluate the same offering differently — without contradictory promises.",
+  "theme": "value-proposition",
+  "audience": [
+    "B2B sellers",
+    "Founders",
+    "Consultants"
+  ],
+  "outcome": "A stakeholder value grid with one coherent message spine and role-specific emphasis.",
+  "version": 2,
+  "updated": "2026-12-14",
+  "tags": [
+    "stakeholders",
+    "buying committee",
+    "value",
+    "messaging"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-capability-to-value",
+      "slug": "capability-to-value",
+      "kind": "article",
+      "title": "Turn what you can do into value a buyer will defend"
+    },
+    {
+      "id": "ext-art-quote-gates",
+      "slug": "quote-gates",
+      "kind": "article",
+      "title": "Should you quote at all?"
+    },
+    {
+      "id": "ext-ex-value-sentence",
+      "slug": "value-sentence",
+      "kind": "exercise",
+      "title": "Value sentence stress test"
+    }
+  ],
+  "body": {
+    "problem": "A single value story thrills a champion and dies in purchasing or finance. Over-customising every deck for every role creates contradiction and delay.",
+    "whyItMatters": "Deals stall when what each role optimises for (their value logic) conflicts and nobody names the conflict. Access alone does not fix a failed value argument.",
+    "principles": [
+      {
+        "name": "Value logics differ by role",
+        "text": "A value logic is simply what that role optimises for and what evidence they trust. Economic buyers may prioritise total cost and risk; technical evaluators performance and proof; operators day-to-day friction; procurement comparability and process; leadership strategic fit."
+      },
+      {
+        "name": "Not every role matters equally",
+        "text": "Some purchases are narrow. Forcing a full committee narrative onto a simple buy wastes time."
+      },
+      {
+        "name": "Coherence over flattery",
+        "text": "Stakeholder-specific emphasis is useful; contradictory promises are not. One primary outcome should still hold."
+      }
+    ],
+    "options": [
+      {
+        "label": "Multi-logic pack",
+        "when": "Strategic, contested evaluation with distinct blockers",
+        "tradeOff": "Preparation time"
+      },
+      {
+        "label": "Two-audience pack (user + economic)",
+        "when": "Clear dual influence without full politics",
+        "tradeOff": "May miss a rare blocker"
+      },
+      {
+        "label": "Single standard pitch",
+        "when": "Low-complexity or repeat buy",
+        "tradeOff": "Less nuance for unusual objections"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "User loves it; procurement wants comparables",
+      "text": "Pattern A (software / services): the daily user likes a trial narrative. Security wants a longer review. Procurement asks for three comparable quotes. A founder or sponsor wants no delivery risk. Primary claim stays the shared outcome. Evidence for procurement clarifies the comparison basis — not only unit price. Pattern B (industrial): operations sees fewer stoppages; technical wants longer qualification; purchasing wants comparables; leadership wants no brand risk — same discipline. If the price gatekeeper will only accept pure parity with no differentiation admitted, reconsider pursuit intensity."
+    },
+    "mistakes": [
+      "Champion-only value stories",
+      "Contradictory promises to different roles",
+      "Mandatory full committee maps on transactional buys",
+      "Confusing “we met everyone” with “each role’s priorities align”"
+    ],
+    "whenToAdapt": "Persona-specific decks help on high-risk multi-stakeholder buys. A single pitch is healthier on simple or repeat purchases. Separate access gaps (who you can reach) from value gaps (whose priorities your claim fails).",
+    "takeaway": "Same offer; different rational evaluations. Coherence beats flattery.",
+    "nextAction": "List only relevant roles for one buy. For each: priority, evidence needed, likely conflict. Write one shared spine plus role emphasis — without contradictory claims."
+  }
+}

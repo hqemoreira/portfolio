@@ -1,0 +1,99 @@
+{
+  "id": "ext-art-quote-gates",
+  "slug": "quote-gates",
+  "kind": "article",
+  "title": "Should you quote at all?",
+  "description": "Treat “send me a quote” as a commercial decision — proceed, clarify, defer, reframe or decline — not an automatic obligation.",
+  "theme": "price-negotiate",
+  "audience": [
+    "Founders",
+    "SMB",
+    "Specialists",
+    "Sellers"
+  ],
+  "outcome": "Three spoken conditions before numbers leave the building, plus a clear commercial move.",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "qualification",
+    "quoting",
+    "capacity",
+    "deals"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-market-vs-opportunity",
+      "slug": "market-vs-opportunity",
+      "kind": "article",
+      "title": "Big markets are not the same as real opportunities"
+    },
+    {
+      "id": "ext-art-contribution",
+      "slug": "contribution",
+      "kind": "article",
+      "title": "Price is not profit: check contribution before you discount"
+    },
+    {
+      "id": "ext-art-negotiation-prep",
+      "slug": "negotiation-prep",
+      "kind": "article",
+      "title": "Prepare to trade — don’t donate margin under pressure"
+    },
+    {
+      "id": "ext-ex-quote-checklist",
+      "slug": "quote-checklist",
+      "kind": "exercise",
+      "title": "Three conditions before you send a quote"
+    }
+  ],
+  "body": {
+    "problem": "Teams treat every request for numbers as a duty. That burns capacity on weak intent, unclear scope and unattractive economics — then celebrates quote volume as progress.",
+    "whyItMatters": "A quote without a decision path is unpaid consulting. Technically feasible offers can still be commercially wrong.",
+    "principles": [
+      {
+        "name": "Customer ≠ opportunity ≠ invitation to quote",
+        "text": "A valued account can still present a weak opportunity. An RFQ can be shopping, process theatre, or a real path to agreement."
+      },
+      {
+        "name": "Qualification ≠ bureaucracy",
+        "text": "Gates protect capacity and contribution — not invent paperwork. Proportionality matters."
+      },
+      {
+        "name": "Decision set",
+        "text": "Proceed (full or indicative); request clarification; propose an alternative path; defer; or decline."
+      }
+    ],
+    "options": [
+      {
+        "label": "Gate-first reply",
+        "when": "Ambiguous package, custom scope, unclear authority",
+        "tradeOff": "May feel slower than “always quote fast” culture"
+      },
+      {
+        "label": "Indicative list only",
+        "when": "Ask collapses toward known SKUs",
+        "tradeOff": "Less complete than a full package quote"
+      },
+      {
+        "label": "Fast full quote",
+        "when": "Known SKU, clear buyer, standard terms, clean contribution",
+        "tradeOff": "Wrong default for custom packages"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "Fast RFQ, unclear owner, custom-sounding scope",
+      "text": "Purchasing asks for a “full package quote” in 48 hours. Champion is warm. No named economic buyer. Scope mixes a standard item with unspecified trial support. Capacity is tight. Hold the full package quote; state three gates; offer a standard list only if the ask collapses to a known SKU."
+    },
+    "mistakes": [
+      "Quoting every enquiry automatically",
+      "Treating quotation volume as success",
+      "Committing engineering before understanding the opportunity",
+      "Rejecting solely because information is incomplete when clarification could resolve it"
+    ],
+    "whenToAdapt": "Speed-first quoting makes sense for known SKUs with clear buyers. Gate-first is the professional default for ambiguous packages. Incomplete information alone is not a reject — unpaid custom quoting without a decision path is.",
+    "takeaway": "An invitation to quote is not automatically an opportunity. Holding or declining can be the professional commercial move.",
+    "nextAction": "On the next inbound quote request, draft three conditions and say them aloud. Decide proceed / clarify / reframe / defer / decline."
+  }
+}

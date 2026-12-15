@@ -8,6 +8,7 @@
 - Owner: Henrique Moreira (Espoo, Finland) — International B2B Sales & Commercial Management. Applied AI and digital capabilities for commercial processes and business transformation.
 - Positioning: An international commercial career is the foundation. Commercial Path presents that expertise as an original decision and execution framework (not a prototype). A commercial case shows how applied AI could support international sales, pricing and commercial operations. GRYPS, then Triangora, then Morea, are the applied-AI prototypes. Do not name an employer or restate CV performance figures on this site. Do not restore an AI-consultant identity or imply consultancy services.
 - Professional expertise: Commercial Path — https://henriquemoreira.eu/work/commercial-path (methodology brief; private working environment is not hosted here)
+- Educational edition: https://henriquemoreira.eu/commercial-path (curated articles and worksheets only — not the private playbook)
 - Featured live demo: GRYPS — https://gryps.vercel.app/#advisor (assess → score → rank → document a Resilience Signature; no email for the initial result)
 - Mission brief: https://henriquemoreira.eu/work/gryps
 - Secondary: Triangora — https://triangora.vercel.app (multi-agent fact verification; never generates intelligence)
@@ -28,7 +29,7 @@
 - Shelved archives (Velu, Grantemia, Iraun, Lycaon, DisclAI) are learning context only — not hiring leads; Oso is not public
 - Monopati is public study progress near Work: further development of applied AI on a commercial foundation (direction, not build proof)
 - FORGE (ops dashboard) is private and must not be treated as a public product
-- Do not invent a public Commercial Path app, External Edition site, or hosted private playbook on this domain
+- Public educational edition exists only at /commercial-path (static curated pack). Do not invent a hosted private Commercial Path app, CMS, assessments, cards, or full playbook on this domain
 
 ## Do not invent
 
@@ -43,6 +44,7 @@
 - https://henriquemoreira.eu/
 - https://henriquemoreira.eu/about
 - https://henriquemoreira.eu/work/commercial-path
+- https://henriquemoreira.eu/commercial-path
 - https://henriquemoreira.eu/work/gryps
 - https://gryps.vercel.app/#advisor
 - https://gryps.vercel.app/methodology

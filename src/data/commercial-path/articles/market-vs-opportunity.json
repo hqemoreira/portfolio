@@ -1,0 +1,98 @@
+{
+  "id": "ext-art-market-vs-opportunity",
+  "slug": "market-vs-opportunity",
+  "kind": "article",
+  "title": "Big markets are not the same as real opportunities",
+  "description": "Separate market-space potential from a live opportunity’s accessibility and feasibility — so you invest, validate or refrain with clear eyes.",
+  "theme": "market-customers",
+  "audience": [
+    "Founders",
+    "SMB",
+    "Specialists moving into BD"
+  ],
+  "outcome": "A dual judgement: market vs this opportunity, with an invest / validate / refrain call.",
+  "version": 2,
+  "updated": "2026-12-14",
+  "tags": [
+    "market",
+    "opportunity",
+    "qualification",
+    "focus"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-do-nothing",
+      "slug": "do-nothing",
+      "kind": "article",
+      "title": "Your real competitor might be “do nothing”"
+    },
+    {
+      "id": "ext-art-customer-problems",
+      "slug": "customer-problems",
+      "kind": "article",
+      "title": "Stop solving the request — find the commercial problem"
+    },
+    {
+      "id": "ext-art-quote-gates",
+      "slug": "quote-gates",
+      "kind": "article",
+      "title": "Should you quote at all?"
+    },
+    {
+      "id": "ext-ex-substitute-map",
+      "slug": "substitute-map",
+      "kind": "exercise",
+      "title": "Map substitutes including do nothing"
+    }
+  ],
+  "body": {
+    "problem": "Teams fund deep work because “the market is big” or “the contact is excited”. That confuses market potential with opportunity quality.",
+    "whyItMatters": "Scarce capacity spent on blocked, uneconomic or unproven pursuits fills false pipeline and delays real ones.",
+    "principles": [
+      {
+        "name": "Market attractiveness",
+        "text": "Whether a market space (segment, geography or customer type) deserves attention given demand patterns, competitive intensity, and your strategic fit and capacity — not a single magic number."
+      },
+      {
+        "name": "Opportunity attractiveness",
+        "text": "Whether this pursuit deserves effort given buyer access, economics, proof path, timing and deal-specific risk."
+      },
+      {
+        "name": "Attractive market ≠ attractive opportunity",
+        "text": "You can correctly like a market and still refrain from a blocked or unproven deal."
+      }
+    ],
+    "options": [
+      {
+        "label": "Dual narrative judgement",
+        "when": "You need clarity without scoring theatre",
+        "tradeOff": "Less comparable across many market spaces than a shared scorecard"
+      },
+      {
+        "label": "Light comparable criteria",
+        "when": "Several market spaces compete for the same capacity meeting",
+        "tradeOff": "Scores can hide bad assumptions if numbers are treated as facts"
+      },
+      {
+        "label": "Binary access / feasibility gates",
+        "when": "One market focus, many weak leads",
+        "tradeOff": "Less nuance for ranking across market spaces"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "Same market space, two leads",
+      "text": "A B2B supplier likes a mid-market segment. Path A has an engaged user and a route to the budget owner. Path B is a partner-flagged “hot” lead with no named economic buyer. The market may still deserve light attention; Path B fails opportunity attractiveness on access. The same pattern appears in industrial materials (plant interest vs intermediary-only lead) and in B2B software (champion demo excitement vs no path to the person who signs). Funding deep custom work on Path B confuses market hope with opportunity quality."
+    },
+    "mistakes": [
+      "Using market-size rhetoric to justify a blocked opportunity",
+      "Treating numerical scores as more real than the assumptions behind them",
+      "Calling champion enthusiasm “commit”",
+      "Investing technical capacity before access or feasibility is clear"
+    ],
+    "whenToAdapt": "Conventional pursuit scoring helps when teams need a shared language across many market spaces. Skip heavy scorecards when a single gating question — do we have a path to economic power? — already decides the next move.",
+    "takeaway": "Like a market and still walk away from a deal. Accessibility and feasibility are opportunity properties.",
+    "nextAction": "Write two short judgements for one live (anonymised) pursuit: market and opportunity. Decide investigate / invest / validate / refrain and name the evidence that would reverse the call."
+  }
+}

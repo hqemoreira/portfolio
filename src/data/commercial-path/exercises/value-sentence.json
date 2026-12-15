@@ -1,0 +1,81 @@
+{
+  "id": "ext-ex-value-sentence",
+  "slug": "value-sentence",
+  "kind": "exercise",
+  "title": "Value sentence stress test",
+  "description": "Write one outcome sentence a sceptical buyer could reuse — then strip product nouns.",
+  "theme": "value-proposition",
+  "audience": [
+    "Founders",
+    "Technical / product",
+    "Consultants",
+    "Sellers"
+  ],
+  "outcome": "One stress-tested value sentence with a named alternative it must beat.",
+  "time": "10–15 min",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "value",
+    "worksheet"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-capability-to-value",
+      "slug": "capability-to-value",
+      "kind": "article",
+      "title": "Turn what you can do into value a buyer will defend"
+    },
+    {
+      "id": "ext-art-stakeholder-value",
+      "slug": "stakeholder-value",
+      "kind": "article",
+      "title": "Different people buy for different reasons"
+    },
+    {
+      "id": "ext-ex-substitute-map",
+      "slug": "substitute-map",
+      "kind": "exercise",
+      "title": "Map substitutes including do nothing"
+    }
+  ],
+  "body": {
+    "purpose": "Force clarity: if the sentence collapses without product nouns, the outcome is still unclear.",
+    "steps": [
+      "Name the buyer type (role + context), not your product category.",
+      "Write: We help [buyer] achieve [outcome] when [trigger], shown by [indicator].",
+      "Remove all product nouns and brand names. Rewrite until the outcome still stands.",
+      "Name the strongest alternative (including do nothing) this sentence must beat.",
+      "List one assumption and one evidence step still required."
+    ],
+    "fields": [
+      {
+        "id": "buyer",
+        "label": "Buyer type"
+      },
+      {
+        "id": "sentence",
+        "label": "Value sentence"
+      },
+      {
+        "id": "stripped",
+        "label": "Sentence after stripping product nouns"
+      },
+      {
+        "id": "alternative",
+        "label": "Strongest alternative to beat"
+      },
+      {
+        "id": "assumption",
+        "label": "Key assumption"
+      },
+      {
+        "id": "evidence",
+        "label": "Next evidence step"
+      }
+    ],
+    "output": "One sentence you could say without slides — plus honesty labels.",
+    "tip": "If the stripped sentence is empty rhetoric, return to the customer-problem article before polishing language."
+  }
+}

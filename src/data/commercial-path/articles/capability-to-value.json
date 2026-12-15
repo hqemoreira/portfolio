@@ -1,0 +1,102 @@
+{
+  "id": "ext-art-capability-to-value",
+  "slug": "capability-to-value",
+  "kind": "article",
+  "title": "Turn what you can do into value a buyer will defend",
+  "description": "Connect features to capabilities, outcomes and commercial value — with honest evidence and a clear line between creating value and capturing it.",
+  "theme": "value-proposition",
+  "audience": [
+    "Technical / product professionals",
+    "Consultants",
+    "Founders"
+  ],
+  "outcome": "A stress-tested value sentence with visible assumptions and a next proof step.",
+  "version": 1,
+  "updated": "2026-12-14",
+  "tags": [
+    "value",
+    "outcomes",
+    "evidence",
+    "positioning"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-stakeholder-value",
+      "slug": "stakeholder-value",
+      "kind": "article",
+      "title": "Different people buy for different reasons"
+    },
+    {
+      "id": "ext-art-customer-problems",
+      "slug": "customer-problems",
+      "kind": "article",
+      "title": "Stop solving the request — find the commercial problem"
+    },
+    {
+      "id": "ext-art-do-nothing",
+      "slug": "do-nothing",
+      "kind": "article",
+      "title": "Your real competitor might be “do nothing”"
+    },
+    {
+      "id": "ext-ex-value-sentence",
+      "slug": "value-sentence",
+      "kind": "exercise",
+      "title": "Value sentence stress test"
+    }
+  ],
+  "body": {
+    "problem": "Technical teams describe what the product does. Commercial conversations fail when that description never becomes an outcome a sceptical committee can reuse — or when polished ROI decks invent numbers without a baseline.",
+    "whyItMatters": "Committees fund outcomes they can defend internally. Feature lists and unsupported percentages both destroy trust.",
+    "principles": [
+      {
+        "name": "The value chain",
+        "text": "Features enable capabilities; capabilities produce benefits; benefits matter as customer outcomes; commercial value is what the customer (and you) can defend."
+      },
+      {
+        "name": "Claim vs recognised value",
+        "text": "A supplier can claim a benefit. Value exists commercially when a buyer role accepts it as relevant and believable enough to act."
+      },
+      {
+        "name": "Creation vs capture",
+        "text": "Creating customer value does not automatically mean you can price or win. Capture depends on alternatives, switching cost, access and your economics."
+      },
+      {
+        "name": "Evidence discipline",
+        "text": "Baselines, assumptions, attribution and proof type matter more than a dramatic percentage with no source."
+      }
+    ],
+    "options": [
+      {
+        "label": "Quantify with a narrow metric",
+        "when": "Shared baseline and controlled trial are possible",
+        "tradeOff": "Takes time to agree the measure"
+      },
+      {
+        "label": "Qualitative risk / continuity narrative",
+        "when": "No baseline; high process uncertainty",
+        "tradeOff": "Harder for pure price buyers"
+      },
+      {
+        "label": "Standard catalogue pitch",
+        "when": "Differentiation is thin and custom ROI would be theatre",
+        "tradeOff": "Less room for premium positioning"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "Process window → continuity claim",
+      "text": "A specialty material widens the process window on a converter line. The supplier wants a “20% less scrap” slide. No shared baseline exists. A defensible argument centres on reduced process risk and continuity — qualitative until a trial design creates comparable evidence — not an unsupported percentage."
+    },
+    "mistakes": [
+      "Feature lists labelled as value propositions",
+      "Unsupported ROI or savings percentages",
+      "Forcing every value bucket onto every offer",
+      "Confusing customer value created with price you can capture"
+    ],
+    "whenToAdapt": "Financial business cases help when baselines and attribution are real. Prefer qualitative risk language when numbers would be theatre. If the value claim is weak, reopen problem diagnosis — do not polish a louder sentence for the wrong stake.",
+    "takeaway": "Outcomes beat features. Honesty about evidence is a commercial skill.",
+    "nextAction": "Write feature → capability → benefit → customer outcome. Strip product nouns. Run the value sentence stress test. Name the strongest alternative your sentence must beat."
+  }
+}

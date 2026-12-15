@@ -286,8 +286,13 @@ export const COMMERCIAL_PATH_CASE = {
     label: 'Practical purpose and audiences',
     paras: [
       'Internally, Commercial Path is my complete professional playbook and working environment for commercial learning and decision support.',
-      'Separately, a curated educational selection may later support people without dedicated commercial expertise — founders, specialists moving into commercial roles, and technical or product professionals who need practical guidance. That external material is not the complete playbook and is not published from this case page.',
+      'Separately, a curated educational selection supports people without dedicated commercial expertise — founders, specialists moving into commercial roles, and technical or product professionals who need practical guidance. That external material is not the complete playbook.',
     ],
+  },
+  educationalCta: {
+    label: 'Explore the educational edition',
+    href: '/commercial-path',
+    note: 'Selected articles and worksheets — distinct from this professional case page.',
   },
   limitations: {
     label: 'Limitations and boundaries',

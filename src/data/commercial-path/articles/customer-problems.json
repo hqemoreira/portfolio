@@ -1,0 +1,92 @@
+{
+  "id": "ext-art-customer-problems",
+  "slug": "customer-problems",
+  "kind": "article",
+  "title": "Stop solving the request — find the commercial problem",
+  "description": "Distinguish expressed requirements from underlying needs, symptoms from root causes, and know when further discovery helps or wastes capacity.",
+  "theme": "market-customers",
+  "audience": [
+    "Technical / product professionals",
+    "Founders",
+    "Specialists"
+  ],
+  "outcome": "A one-page problem diagnosis: ask vs stake, labelled uncertainty, discovery depth decision.",
+  "version": 2,
+  "updated": "2026-12-14",
+  "tags": [
+    "discovery",
+    "problems",
+    "needs",
+    "qualification"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-capability-to-value",
+      "slug": "capability-to-value",
+      "kind": "article",
+      "title": "Turn what you can do into value a buyer will defend"
+    },
+    {
+      "id": "ext-art-do-nothing",
+      "slug": "do-nothing",
+      "kind": "article",
+      "title": "Your real competitor might be “do nothing”"
+    },
+    {
+      "id": "ext-art-market-vs-opportunity",
+      "slug": "market-vs-opportunity",
+      "kind": "article",
+      "title": "Big markets are not the same as real opportunities"
+    }
+  ],
+  "body": {
+    "problem": "Buyers often open with a specification, a feature request or “need a quote”. That expression may be a symptom, a procurement formality, a real need — or all three.",
+    "whyItMatters": "Selling to the request as stated is sometimes right and sometimes commercially blind. Misreading the stake burns customisation capacity on the wrong offer.",
+    "principles": [
+      {
+        "name": "Requirement ≠ need",
+        "text": "An expressed requirement is what was asked for. A need is the job, outcome or risk the buyer is trying to manage."
+      },
+      {
+        "name": "Symptom vs root cause",
+        "text": "Scrap, delays, complaints and “we need X” can be symptoms. Causes may sit in process, supply variability, capability gaps or incentives."
+      },
+      {
+        "name": "Unrecognised ≠ automatic opportunity",
+        "text": "Customers may not see a problem you notice. That can justify careful probing — or a respectful hold. Manufacturing pain to force a sale is not diagnosis."
+      }
+    ],
+    "options": [
+      {
+        "label": "Two targeted questions then decide",
+        "when": "Ambiguous stake, high customisation risk",
+        "tradeOff": "May look slow to an impatient intermediary"
+      },
+      {
+        "label": "Compliance-mode response",
+        "when": "Locked tender or non-negotiable specification",
+        "tradeOff": "Little room to reframe value"
+      },
+      {
+        "label": "Hold and learn without calling it a pursuit",
+        "when": "Interest without ownership of consequence",
+        "tradeOff": "No near-term revenue theatre"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "Feature request, tender line, or “same as before, faster”",
+      "text": "Pattern A (product/SaaS): a champion asks for “one more integration” after a strong demo. Fact: the request exists. Assumption: the integration is the solution. Hypothesis: the stake is hand-off friction or reporting risk for another team. Unanswered: who owns the consequence and budget. Pattern B (industrial supply): purchasing asks for a drop-in match; operations has rising scrap; an intermediary translates “same grade, faster”. Same discipline applies. Probe the person who feels the cost with two questions before a full build — or honour a locked tender with minimal discovery if the path is pure compliance."
+    },
+    "mistakes": [
+      "Treating every RFP line as a full solution-selling opportunity",
+      "Endless discovery when the problem and owner are already clear",
+      "Manufacturing “pain” the customer will not fund",
+      "Jumping to features before naming the stake"
+    ],
+    "whenToAdapt": "Deep discovery helps when stakes are ambiguous or customisation risk is high. Skip ritual discovery when the path is locked compliance — compete on credible delivery and economics instead.",
+    "takeaway": "Requirements are data; needs are judgements that need evidence. Good diagnosis includes knowing when to stop asking.",
+    "nextAction": "On one anonymised enquiry: quote the ask; list problem hypotheses; mark Fact / Assumption / Unanswered; decide act / probe once / hold."
+  }
+}

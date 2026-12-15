@@ -55,8 +55,27 @@ export default function CommercialPathCase({ theme = 'dark' }) {
         { label: 'Stages', value: 'Understand → Assess → Validate → Execute → Improve' },
         { label: 'Form', value: 'Decision & execution framework' },
         { label: 'Private app', value: 'Offline · not hosted here' },
+        { label: 'Educational', value: 'Selected edition at /commercial-path' },
         { label: 'Posture', value: 'Non-commercial · not a product for sale' },
       ]}
+      cta={
+        <Link
+          to="/commercial-path"
+          style={{
+            fontFamily: "'Syne', sans-serif",
+            fontSize: '11px',
+            letterSpacing: '0.12em',
+            textTransform: 'uppercase',
+            color: c.amber,
+            textDecoration: 'none',
+            minHeight: 44,
+            display: 'inline-flex',
+            alignItems: 'center',
+          }}
+        >
+          Open educational edition →
+        </Link>
+      }
     />
   )
 
@@ -174,6 +193,29 @@ export default function CommercialPathCase({ theme = 'dark' }) {
 
             <CaseSection id="purpose" label={study.purpose.label} accent={c.amber}>
               <Paras paras={study.purpose.paras} c={c} />
+              {study.educationalCta ? (
+                <div style={{ marginTop: 18 }}>
+                  <Link
+                    to={study.educationalCta.href}
+                    style={{
+                      fontFamily: "'Syne', sans-serif",
+                      fontSize: '12px',
+                      letterSpacing: '0.14em',
+                      textTransform: 'uppercase',
+                      color: c.amber,
+                      textDecoration: 'none',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      minHeight: 44,
+                    }}
+                  >
+                    {study.educationalCta.label} →
+                  </Link>
+                  <p style={{ fontFamily: "'Lora', serif", fontSize: '13px', color: c.quiet, margin: '8px 0 0', lineHeight: 1.6 }}>
+                    {study.educationalCta.note}
+                  </p>
+                </div>
+              ) : null}
             </CaseSection>
 
             <CaseSection id="limitations" label={study.limitations.label} accent={c.amber}>

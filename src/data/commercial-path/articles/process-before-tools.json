@@ -1,0 +1,86 @@
+{
+  "id": "ext-art-process-before-tools",
+  "slug": "process-before-tools",
+  "kind": "article",
+  "title": "Diagnose the process before you buy the tool",
+  "description": "Map bottlenecks, handovers and root causes before deciding whether technology is necessary — including when do nothing or simplify is the answer.",
+  "theme": "digital-ai",
+  "audience": [
+    "Founders",
+    "Tech / product leaders",
+    "SMB operators"
+  ],
+  "outcome": "A process diagnosis sheet with baseline, labelled uncertainty and a next validation action.",
+  "version": 2,
+  "updated": "2026-12-14",
+  "tags": [
+    "process",
+    "tools",
+    "AI",
+    "operations"
+  ],
+  "pairedWith": null,
+  "related": [
+    {
+      "id": "ext-art-choose-ai-levers",
+      "slug": "choose-ai-levers",
+      "kind": "article",
+      "title": "Digitalise, automate, assist — or keep it human?"
+    },
+    {
+      "id": "ext-ex-ai-process-pain",
+      "slug": "ai-process-pain",
+      "kind": "exercise",
+      "title": "Name the step, outcome and proof"
+    }
+  ],
+  "body": {
+    "problem": "Teams buy tools when work feels slow. Technology selected before diagnosis can automate waste, ignore root causes and create new handovers.",
+    "whyItMatters": "Orphan tools and failed pilots consume cash and attention. Commercial improvement starts with the process and the decision it serves.",
+    "principles": [
+      {
+        "name": "Process before tools",
+        "text": "Name the problem, users and baseline before selecting technology."
+      },
+      {
+        "name": "Manual ≠ inefficient",
+        "text": "Low-frequency, high-judgement work may stay manual. Employee inconvenience alone does not justify investment."
+      },
+      {
+        "name": "Baseline first",
+        "text": "Capture current time, error rate, rework or customer impact lightly — enough to know if a later change worked."
+      }
+    ],
+    "options": [
+      {
+        "label": "Do nothing",
+        "when": "Pain is noise relative to capacity and risk",
+        "tradeOff": "No theatre; requires honesty"
+      },
+      {
+        "label": "Simplify / clarify ownership",
+        "when": "Handovers and definitions are the break",
+        "tradeOff": "Behaviour change, not vendor demos"
+      },
+      {
+        "label": "Light digitalise after diagnosis",
+        "when": "Ownership is clear and a shared field or status would stick",
+        "tradeOff": "Slower than buying a suite"
+      }
+    ],
+    "example": {
+      "label": "Illustrative / synthetic",
+      "title": "“We need an AI assistant” for proposals",
+      "text": "A small B2B services firm wants AI to speed proposals. Delay actually sits in unclear scoping hand-offs between sales and delivery. No baseline for cycle time or rework. Better: name the step and outcome; map hand-offs; take a two-week baseline; fix who owns scoping; only then consider AI assistance for first drafts — with a human owner, verification and a stop rule."
+    },
+    "mistakes": [
+      "Selecting technology before understanding the problem",
+      "Automating unowned steps",
+      "Starting a pilot without a baseline",
+      "Treating every manual process as inefficient"
+    ],
+    "whenToAdapt": "Buy or pilot when the problem and baseline are already clear and ownership exists. Otherwise diagnose first. Ask what would change if you bought nothing this quarter.",
+    "takeaway": "Process before tools. Do nothing and simplify are valid professional outcomes.",
+    "nextAction": "Complete the AI process-pain worksheet for one step: name the step, intended outcome and proof. Sketch handovers before any vendor conversation."
+  }
+}
