@@ -57,7 +57,7 @@ export const cv = {
 
   roles: [
     {
-      title: 'Sales Manager – Commercial Excellence & Customer Solutions',
+      title: 'Sales Manager',
       dates: '01/2018–05/2026',
       points: [
         'Delivered nearly 10% average annual sales-volume growth and nearly 3% average annual selling-price growth in Portugal, alongside over 4% annual price growth across international agent markets.',
