@@ -57,11 +57,13 @@ export const cv = {
 
   roles: [
     {
-      title: 'Sales Manager',
+      title: 'Sales Manager – Commercial Excellence & Customer Solutions',
       dates: '01/2018–05/2026',
       points: [
+        'Delivered nearly 10% average annual sales-volume growth and nearly 3% average annual selling-price growth in Portugal, alongside over 4% annual price growth across international agent markets.',
+        'Managed a commercial portfolio with €26M+ annual order inflow (2025), covering 17 markets, 50+ active ship-to accounts and 27,500+ tonnes.',
+        'Exercised delegated authority to negotiate, approve and confirm annual customer agreements valued at up to €1M, within the established approval framework; larger global agreements operated under centrally negotiated frameworks.',
         'Full commercial responsibility for Portugal across the entire paperboard portfolio, and commercial management of corrugated agent-market business across Europe and MEA.',
-        "Exercised delegated authority to negotiate, approve and confirm annual customer agreements within the company's established approval framework.",
         "Managed global strategic accounts where pricing and contractual frameworks were negotiated centrally with the customer's regional or global headquarters; coordinated customer relationships and commercial execution within those agreements.",
         'Managed pricing, negotiations, multi-year agreements, forecasting, budgeting and reporting, balancing customer value, market conditions and business performance.',
         'Coordinated customers, agents and internal teams, working closely with Supply Chain, Demand Planning, Logistics, Credit Control and Marketing.',
