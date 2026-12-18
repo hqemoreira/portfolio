@@ -7,9 +7,9 @@ import {
   CAPABILITIES_HEADLINE,
   CONTACT_BODY,
   CONTACT_HEADLINE,
+  CV_PATH,
   EMAIL,
   PROJECT_BRIEFS,
-  SITE_DESCRIPTION,
   SITE_TITLE,
   GITHUB_URL,
   GRYPS_PRIMARY_CTA,
@@ -19,6 +19,10 @@ import {
   HERO_LOCATION,
   HERO_SUBLINE,
   HERO_SUPPORT,
+  HOME_METRICS,
+  HOME_METRICS_FOOTNOTE,
+  HOME_PROTOTYPE_STATUS,
+  HOME_SCOPE_PARAGRAPH,
   EXPERIENCE_PARAS,
   NONCOMMERCIAL_LINE,
   LINKEDIN_URL,
@@ -590,13 +594,62 @@ function Hero({ isLight }) {
         </div>
         <div
           style={{
+            marginTop: phone ? '12px' : '14px',
+            display: 'flex',
+            gap: phone ? '14px' : '18px',
+            flexWrap: 'wrap',
+            justifyContent: 'center',
+            alignItems: 'center',
+            animation: 'hmFadeUp 1s cubic-bezier(0.16,1,0.3,1) 0.34s both',
+          }}
+        >
+          <Link
+            to="/cv"
+            style={{
+              fontFamily: "'JetBrains Mono', monospace",
+              fontSize: phone ? '9px' : '10px',
+              letterSpacing: '0.12em',
+              textTransform: 'uppercase',
+              color: c.amber,
+              textDecoration: 'none',
+              borderBottom: `1px solid ${c.amber}66`,
+              padding: '6px 0',
+              minHeight: 40,
+              display: 'inline-flex',
+              alignItems: 'center',
+            }}
+          >
+            View CV
+          </Link>
+          <a
+            href={CV_PATH}
+            download="Henrique_Moreira_CV.pdf"
+            style={{
+              fontFamily: "'JetBrains Mono', monospace",
+              fontSize: phone ? '9px' : '10px',
+              letterSpacing: '0.12em',
+              textTransform: 'uppercase',
+              color: c.muted,
+              textDecoration: 'none',
+              borderBottom: `1px solid ${c.muted}55`,
+              padding: '6px 0',
+              minHeight: 40,
+              display: 'inline-flex',
+              alignItems: 'center',
+            }}
+          >
+            Download PDF
+          </a>
+        </div>
+        <div
+          style={{
             marginTop: phone ? '14px' : '18px',
             fontFamily: "'JetBrains Mono', monospace",
             fontSize: phone ? '9px' : '10px',
             letterSpacing: '0.06em',
             color: c.muted,
             lineHeight: 1.5,
-            animation: 'hmFadeUp 1s cubic-bezier(0.16,1,0.3,1) 0.34s both',
+            animation: 'hmFadeUp 1s cubic-bezier(0.16,1,0.3,1) 0.36s both',
           }}
         >
           {HERO_LOCATION}
@@ -630,6 +683,92 @@ function Hero({ isLight }) {
           />
         </div>
       </div>
+    </section>
+  )
+}
+
+function MetricsAndScope({ isLight }) {
+  const { phone } = useBreakpoint()
+  const c = t(isLight)
+
+  return (
+    <section
+      aria-label="Commercial scope"
+      style={{
+        maxWidth: 920,
+        margin: '0 auto',
+        paddingTop: phone ? 8 : 4,
+        paddingBottom: phone ? 28 : 36,
+        paddingLeft: phone ? 'max(16px, env(safe-area-inset-left))' : 40,
+        paddingRight: phone ? 'max(16px, env(safe-area-inset-right))' : 40,
+        boxSizing: 'border-box',
+      }}
+    >
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: phone ? '1fr 1fr' : 'repeat(4, minmax(0, 1fr))',
+          gap: phone ? '18px 12px' : '20px 24px',
+          borderTop: `1px solid ${c.divider}`,
+          borderBottom: `1px solid ${c.divider}`,
+          paddingTop: phone ? 22 : 26,
+          paddingBottom: phone ? 22 : 26,
+        }}
+      >
+        {HOME_METRICS.map((metric) => (
+          <div key={metric.value} style={{ minWidth: 0, textAlign: phone ? 'left' : 'center' }}>
+            <div
+              style={{
+                fontFamily: "'Syne', sans-serif",
+                fontSize: phone ? '15px' : '17px',
+                fontWeight: 700,
+                color: c.ink,
+                letterSpacing: '0.01em',
+                marginBottom: 6,
+                lineHeight: 1.25,
+              }}
+            >
+              {metric.value}
+            </div>
+            <div
+              style={{
+                fontFamily: "'Lora', serif",
+                fontSize: phone ? '12px' : '13px',
+                color: c.muted,
+                lineHeight: 1.45,
+              }}
+            >
+              {metric.label}
+            </div>
+          </div>
+        ))}
+      </div>
+      <p
+        style={{
+          fontFamily: "'JetBrains Mono', monospace",
+          fontSize: '8px',
+          letterSpacing: '0.06em',
+          color: c.quiet,
+          lineHeight: 1.55,
+          margin: '12px 0 0',
+          textAlign: phone ? 'left' : 'center',
+        }}
+      >
+        {HOME_METRICS_FOOTNOTE}
+      </p>
+      <p
+        style={{
+          fontFamily: "'Lora', serif",
+          fontSize: phone ? '14px' : '15px',
+          color: c.body,
+          lineHeight: 1.7,
+          margin: phone ? '20px 0 0' : '24px auto 0',
+          maxWidth: 720,
+          textAlign: phone ? 'left' : 'center',
+        }}
+      >
+        {HOME_SCOPE_PARAGRAPH}
+      </p>
     </section>
   )
 }
@@ -979,11 +1118,24 @@ function Work({ isLight }) {
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
             color: c.muted,
-            margin: '0 0 28px',
+            margin: '0 0 8px',
             textAlign: 'left',
           }}
         >
           GRYPS leads. Triangora and Morea follow.
+        </p>
+        <p
+          style={{
+            fontFamily: "'JetBrains Mono', monospace",
+            fontSize: '9px',
+            letterSpacing: '0.12em',
+            textTransform: 'uppercase',
+            color: c.quiet,
+            margin: '0 0 28px',
+            textAlign: 'left',
+          }}
+        >
+          {HOME_PROTOTYPE_STATUS}
         </p>
       </RevealWrapper>
 
@@ -1269,6 +1421,9 @@ function Contact({ isLight }) {
           <Link to="/cv" style={{ textDecoration: 'none', width: phone ? '100%' : undefined }}>
             <div style={contactBtn(true)}>View CV</div>
           </Link>
+          <a href={CV_PATH} download="Henrique_Moreira_CV.pdf" style={{ textDecoration: 'none', width: phone ? '100%' : undefined }}>
+            <div style={contactBtn(false)}>Download PDF</div>
+          </a>
           <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" style={{ textDecoration: 'none', width: phone ? '100%' : undefined }}>
             <div style={contactBtn(false)}>LinkedIn ↗</div>
           </a>
@@ -1442,10 +1597,10 @@ export default function Portfolio({ theme = 'dark' }) {
           email: 'hqe.moreira@gmail.com',
           jobTitle: 'International B2B Sales & Commercial Management',
           description:
-            SITE_DESCRIPTION + ' Personal reskilling, non-commercial. Lead proof: GRYPS. A separate case shows how applied AI could support international commercial processes.',
+            'International B2B commercial management with 18 years in international industrial B2B. About €26M annual order inflow across 17 markets. Applied AI prototypes for commercial decisions. Personal reskilling, non-commercial. Lead proof: GRYPS.',
           address: { '@type': 'PostalAddress', addressLocality: 'Espoo', addressCountry: 'FI' },
-          sameAs: ['https://www.linkedin.com/in/hqemoreira', 'https://github.com/hqemoreira'],
-          knowsAbout: ['International B2B', 'Industrial Business', 'Applied AI', 'Digital Transformation', 'Systems Thinking', 'EU AI Act', 'Commercial Operations'],
+          sameAs: ['https://www.linkedin.com/in/hqemoreira'],
+          knowsAbout: ['International B2B', 'Industrial Business', 'Commercial Operations', 'Pricing', 'Key Accounts', 'Applied AI'],
         },
         {
           '@type': 'FAQPage',
@@ -1515,6 +1670,7 @@ export default function Portfolio({ theme = 'dark' }) {
     <div style={{ background: c.bg, minHeight: '100vh', overflowX: 'hidden', transition: 'background 0.4s ease' }}>
       <BgLayers isLight={isLight} />
       <Hero isLight={isLight} />
+      <MetricsAndScope isLight={isLight} />
       <Capabilities isLight={isLight} />
       <CommercialExpertise isLight={isLight} />
       <BidConcept isLight={isLight} />

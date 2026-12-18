@@ -1,54 +1,9 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { cv } from '../../content/cv.js'
 import { CV_PATH, NONCOMMERCIAL_LINE, SITE_TITLE } from '../copy'
 import { useBreakpoint } from '../hooks/useBreakpoint'
-import { GRYPS_ADVISOR, MOREA_URL, TRIANGORA_URL, t } from '../theme'
-
-const CV_TITLE = 'Henrique Moreira — CV'
-const CV_CANONICAL = 'https://henriquemoreira.eu/cv'
-const CV_DESCRIPTION =
-  'Curriculum vitae of Henrique Moreira: international B2B sales and commercial management, professional experience, education, capabilities and languages.'
-
-const ROLES = [
-  {
-    title: 'Sales Manager – Commercial Excellence & Customer Solutions',
-    dates: '01/2018–05/2026',
-    place: 'Finland · International industrial B2B (paperboard)',
-    points: [
-      'Grew Portugal sales volume by +9.84% avg / year. Achieved average annual selling-price growth of 2.97% in Portugal. Delivered +4.26% annual price growth in international agent markets.',
-      'Full commercial responsibility for Portugal and 50 international customer accounts across agent markets in Europe and MEA, including cross-cultural stakeholder coordination.',
-      'Pricing strategy, contract negotiations and multi-year agreements. Demand alignment and portfolio performance. Commercial forecasting, budgeting and reporting. SAP/CRM Advanced Key User.',
-      'Improved commercial reporting and visibility through SAP, BW, CRM and Power BI.',
-      'Cross-functional collaboration with Supply Chain, Demand Planning, Logistics, Customer Service, Credit Control, Marketing and Sustainability.',
-    ],
-  },
-  {
-    title: 'Sales Support Manager – Commercial Reporting & Business Insights',
-    dates: '04/2015–12/2017',
-    place: 'Finland',
-    points: [
-      'Commercial operations support, budgeting, forecasting and reporting. Global lead follow-up and operational support to the Commercial Director.',
-      'Production alignment, pricing support, contract structuring and portfolio development. Market intelligence and business expansion support.',
-    ],
-  },
-  {
-    title: 'Customer Service Coordinator & Business Process',
-    dates: '04/2008–03/2015',
-    place: 'Belgium / Finland',
-    points: [
-      'International order-to-delivery management. Export documentation and compliance. CRM customer master data and service agreements.',
-      'Coordination with Sales, Mill Operations and Credit Management across international teams. Process improvement and service reliability.',
-    ],
-  },
-]
-
-const CAPABILITIES = [
-  ['Business & international management (established at Metsä Board)', 'International B2B sales and business development, customer and key account management, commercial operations and business insights, pricing, market development and commercial performance, cross-functional coordination and process improvement, and cross-cultural stakeholder engagement.'],
-  ['Product & systems thinking (evolving application)', 'Problem discovery, process improvement, business analysis, workflow design, solution design and AI solution scoping.'],
-  ['Applied AI & technology (developing through practice)', 'AI product prototyping, multi-agent workflows, automation, evidence verification, AI quality and evaluation, and AI-enabled commercial workflows.'],
-  ['Enterprise systems experience', 'SAP, Power BI, CRM, BW, and Microsoft Power Platform / Power Automate (PL-900 & PL-200 in progress).'],
-  ['Prototype stack (evidence, not the headline)', 'Next.js, Neon, MapLibre, Vite, React, Vercel, and optional GroqCloud.'],
-]
+import { t } from '../theme'
 
 function SectionTitle({ children, color }) {
   return (
@@ -74,13 +29,13 @@ export default function Cv({ theme = 'dark' }) {
   const { phone } = useBreakpoint()
 
   useEffect(() => {
-    document.title = CV_TITLE
+    document.title = cv.meta.webTitle
     const meta = document.querySelector('meta[name="description"]')
     const canonical = document.querySelector('link[rel="canonical"]')
     const previousDescription = meta?.getAttribute('content')
     const previousCanonical = canonical?.getAttribute('href')
-    if (meta) meta.setAttribute('content', CV_DESCRIPTION)
-    if (canonical) canonical.setAttribute('href', CV_CANONICAL)
+    if (meta) meta.setAttribute('content', cv.meta.webDescription)
+    if (canonical) canonical.setAttribute('href', cv.meta.canonical)
     return () => {
       document.title = SITE_TITLE
       if (meta && previousDescription) meta.setAttribute('content', previousDescription)
@@ -106,29 +61,26 @@ export default function Cv({ theme = 'dark' }) {
           Curriculum vitae
         </p>
         <h1 style={{ fontFamily: "'Fraunces', serif", fontWeight: 200, fontStyle: 'italic', fontSize: phone ? '40px' : 'clamp(44px, 6vw, 64px)', letterSpacing: '-0.03em', lineHeight: 1.05, color: c.ink, margin: '0 0 14px' }}>
-          Henrique Moreira
+          {cv.name}
         </h1>
-        <p style={{ fontFamily: "'Syne', sans-serif", fontSize: phone ? '14px' : '16px', fontWeight: 700, letterSpacing: '0.01em', color: c.ink, lineHeight: 1.4, margin: '0 0 8px', maxWidth: 680 }}>
-          International B2B Sales & Commercial Management | Commercial Excellence | Applied AI & Digital Transformation
-        </p>
-        <p style={{ fontFamily: "'Lora', serif", fontSize: '16px', lineHeight: 1.55, color: c.body, margin: '0 0 18px', maxWidth: 620 }}>
-          Commercial experience amplified by applied AI and digital capabilities.
+        <p style={{ fontFamily: "'Syne', sans-serif", fontSize: phone ? '14px' : '16px', fontWeight: 700, letterSpacing: '0.01em', color: c.ink, lineHeight: 1.4, margin: '0 0 18px', maxWidth: 680 }}>
+          {cv.tagline}
         </p>
         <p style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: '11px', lineHeight: 1.7, color: c.muted, margin: '0 0 18px' }}>
-          Espoo, Finland
+          {cv.location}
           <span aria-hidden="true"> · </span>
-          <a href="tel:+358401436351" style={{ color: c.muted }}>+358 40 143 6351</a>
+          <a href={cv.phoneHref} style={{ color: c.muted }}>{cv.phone}</a>
           <span aria-hidden="true"> · </span>
-          <a href="mailto:hqe.moreira@gmail.com" style={{ color: c.muted }}>hqe.moreira@gmail.com</a>
+          <a href={cv.emailHref} style={{ color: c.muted }}>{cv.email}</a>
           <span aria-hidden="true"> · </span>
-          <a href="https://www.linkedin.com/in/hqemoreira" style={{ color: c.muted }}>LinkedIn</a>
+          <a href={cv.linkedinHref} style={{ color: c.muted }}>{cv.linkedinLabel}</a>
           <span aria-hidden="true"> · </span>
-          <Link to="/" style={{ color: c.muted }}>henriquemoreira.eu</Link>
+          <Link to="/" style={{ color: c.muted }}>{cv.websiteLabel}</Link>
         </p>
         <p className="cv-actions no-print" style={{ margin: '0 0 36px' }}>
           <a
             href={CV_PATH}
-            download="Henrique_Moreira_CV.pdf"
+            download={cv.meta.pdfFilename}
             style={{
               display: 'inline-flex',
               alignItems: 'center',
@@ -152,22 +104,38 @@ export default function Cv({ theme = 'dark' }) {
         <section className="cv-block" style={{ marginBottom: 36 }}>
           <SectionTitle color={c.amber}>Profile</SectionTitle>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-            <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.7, margin: 0 }}>
-              International B2B commercial professional with 18 years at Metsä Board across industrial business environments, combining commercial management, customer relationships, business process improvement and commercial insights. Experienced in international customer and agent-market coordination, stakeholder engagement and cross-cultural business environments. Multilingual communication supports the ability to build relationships and coordinate commercial activities across diverse markets.
-            </p>
-            <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.7, margin: 0 }}>
-              Combines extensive commercial experience with developing applied AI and digital capabilities for business process improvement, commercial analysis and business transformation. Recent professional development includes OpenAI Academy learning in AI Foundations, Applied AI Foundations and Scope AI Solutions, complemented by practical experimentation with AI-enabled workflows and digital prototypes. GRYPS is the lead research prototype; Triangora and Morea follow. Monopati tracks further study.
-            </p>
+            {cv.profile.map((para) => (
+              <p key={para.slice(0, 48)} style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.7, margin: 0 }}>
+                {para}
+              </p>
+            ))}
           </div>
         </section>
 
         <section className="cv-block" style={{ marginBottom: 36 }}>
+          <SectionTitle color={c.amber}>What I bring</SectionTitle>
+          <ul style={{ margin: 0, paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 8 }}>
+            {cv.whatIBring.map((item) => (
+              <li key={item.label} style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
+                <strong style={{ fontFamily: "'Syne', sans-serif", fontSize: '13px', fontWeight: 700, color: c.ink }}>
+                  {item.label}:
+                </strong>{' '}
+                {item.detail}
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="cv-block" style={{ marginBottom: 36 }}>
           <SectionTitle color={c.amber}>Professional experience</SectionTitle>
-          <p className="cv-employer" style={{ fontFamily: "'Syne', sans-serif", fontSize: '14px', fontWeight: 700, color: c.ink, margin: '0 0 16px' }}>
-            Metsä Board
+          <p className="cv-employer" style={{ fontFamily: "'Syne', sans-serif", fontSize: '14px', fontWeight: 700, color: c.ink, margin: '0 0 4px' }}>
+            {cv.employer.name}
+          </p>
+          <p style={{ fontFamily: "'Lora', serif", fontStyle: 'italic', fontSize: '14px', color: c.muted, margin: '0 0 16px' }}>
+            {cv.employer.place}
           </p>
           <div className="cv-rail" style={{ borderLeft: `1px solid ${c.border}`, marginLeft: 4, paddingLeft: 18 }}>
-            {ROLES.map((role) => (
+            {cv.roles.map((role) => (
               <article key={role.title} className="cv-role" style={{ position: 'relative', marginBottom: 26 }}>
                 <span className="cv-dot" aria-hidden="true" style={{ position: 'absolute', left: -22, top: 7, width: 7, height: 7, borderRadius: '50%', background: c.amber }} />
                 <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap', alignItems: 'baseline' }}>
@@ -183,7 +151,7 @@ export default function Cv({ theme = 'dark' }) {
                 </p>
                 <ul style={{ margin: 0, paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 6 }}>
                   {role.points.map((point) => (
-                    <li key={point.slice(0, 32)} style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
+                    <li key={point.slice(0, 40)} style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
                       {point}
                     </li>
                   ))}
@@ -194,70 +162,40 @@ export default function Cv({ theme = 'dark' }) {
         </section>
 
         <section className="cv-block" style={{ marginBottom: 36 }}>
-          <SectionTitle color={c.amber}>Education</SectionTitle>
-          <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6, margin: '0 0 10px' }}>
-            <strong style={{ fontWeight: 700, color: c.ink }}>Executive Education Diploma – Sales & Strategic Commercial Leadership</strong>
-            {' · Hanken Executive Education, Finland · 2025'}
+          <SectionTitle color={c.amber}>Selected prototypes</SectionTitle>
+          <p style={{ fontFamily: "'Lora', serif", fontSize: '14px', fontStyle: 'italic', color: c.muted, margin: '0 0 10px' }}>
+            {cv.prototypesNote}
           </p>
-          <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6, margin: 0 }}>
-            <strong style={{ fontWeight: 700, color: c.ink }}>Bachelor of Social Science (B.Soc.Sc.)</strong>
-            {' · Faculdade de Letras da Universidade do Porto, Portugal · 2004'}
-          </p>
-        </section>
-
-        <section className="cv-block" style={{ marginBottom: 36 }}>
-          <SectionTitle color={c.amber}>Certifications & development</SectionTitle>
-          <ul style={{ margin: 0, paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 6 }}>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>Microsoft Power Platform PL-900 and PL-200 — in progress (target end of January 2027).</li>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>OpenAI Academy: AI Foundations · Applied AI Foundations · Scope AI Solutions.</li>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>Certified Lean Six Sigma Green Belt | BPM Master Class.</li>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
-              Ongoing study in applied AI, automation and systems design —{' '}
-              <a href="https://monopati.vercel.app/progress" style={{ color: c.body }}>monopati.vercel.app/progress</a>.
-            </li>
+          <ul style={{ margin: 0, paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 8 }}>
+            {cv.prototypes.map((proto) => (
+              <li key={proto.name} style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
+                <strong style={{ color: c.ink }}>{proto.name}:</strong> {proto.detail}{' '}
+                {proto.links.map((link, i) => (
+                  <span key={link.href}>
+                    {i > 0 ? ' · ' : null}
+                    <a href={link.href} style={{ color: c.amber }}>{link.label}</a>
+                  </span>
+                ))}
+              </li>
+            ))}
           </ul>
         </section>
 
         <section className="cv-block" style={{ marginBottom: 36 }}>
-          <SectionTitle color={c.amber}>Skills and capabilities</SectionTitle>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-            {CAPABILITIES.map(([label, detail]) => (
-              <p key={label} style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6, margin: 0 }}>
-                <strong style={{ fontFamily: "'Syne', sans-serif", fontSize: '13px', fontWeight: 700, color: c.ink }}>{label}. </strong>
-                {detail}
-              </p>
+          <SectionTitle color={c.amber}>Education and development</SectionTitle>
+          <ul style={{ margin: 0, paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 6 }}>
+            {cv.educationAndDevelopment.map((line) => (
+              <li key={line.slice(0, 40)} style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
+                {line}
+              </li>
             ))}
-          </div>
-        </section>
-
-        <section className="cv-block" style={{ marginBottom: 36 }}>
-          <SectionTitle color={c.amber}>Selected research prototypes</SectionTitle>
-          <p style={{ fontFamily: "'Lora', serif", fontSize: '14px', fontStyle: 'italic', color: c.muted, margin: '0 0 10px' }}>
-            Non-commercial skill demonstrations — not client deployments or products for sale.
-          </p>
-          <ul style={{ margin: 0, paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 8 }}>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
-              <strong style={{ color: c.ink }}>GRYPS (Model v0.4) — featured case:</strong> decision-support for Nordic / Arctic remote connectivity resilience (assess → score → rank → document a Resilience Signature). Proves problem framing, methodology and end-to-end ship.{' '}
-              <a href={GRYPS_ADVISOR} style={{ color: c.amber }}>gryps.vercel.app</a>
-              {' · '}
-              <Link to="/work/gryps" style={{ color: c.amber }}>henriquemoreira.eu/work/gryps</Link>
-            </li>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
-              <strong style={{ color: c.ink }}>Triangora:</strong> verifies existing claims via independent source families; never generates claims; abstention when evidence is thin.{' '}
-              <a href={TRIANGORA_URL} style={{ color: c.amber }}>triangora.vercel.app</a>
-            </li>
-            <li style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
-              <strong style={{ color: c.ink }}>Morea:</strong> educational EU AI Act Article 4 Evidence Pack walkthrough (not a compliance service).{' '}
-              <a href={MOREA_URL} style={{ color: c.amber }}>morea-pack.vercel.app</a>
-              {' · Shelved: Velu, Grantemia, Iraun, Lycaon, DisclAI.'}
-            </li>
           </ul>
         </section>
 
         <section className="cv-block">
           <SectionTitle color={c.amber}>Languages</SectionTitle>
           <p style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6, margin: 0 }}>
-            Portuguese (native); English, Spanish, Catalan and French (fluent); Finnish (intermediate).
+            {cv.languages}
           </p>
         </section>
 

@@ -8,26 +8,41 @@ export const ROLE_FOCUS =
 
 export const HERO_IDENTITY_PRIMARY = 'International B2B Sales & Commercial Management'
 
-export const HERO_IDENTITY_SECONDARY =
-  'Applied AI and digital capabilities for commercial processes and business transformation.'
+export const HERO_IDENTITY_SECONDARY = 'Applied AI for commercial decisions'
 
 export const HERO_SUBLINE =
-  'Two decades in international commercial operations, across markets, customers and complex processes.'
+  'International B2B sales and commercial management, extended through applied AI.'
 
 export const HERO_SUPPORT =
-  'International commercial experience, multilingual communication and cross-cultural collaboration, combined with applied AI and digital capabilities.'
+  'Pricing, contracts, key accounts and international markets — now extended with applied AI prototypes for commercial decisions.'
 
-export const HERO_FOCUS = 'International B2B · Commercial Growth · Applied AI'
+export const HERO_FOCUS = 'International B2B · Pricing & Contracts · Applied AI'
 
 export const HERO_ASK = ROLE_FOCUS
 
 export const HERO_LOCATION = 'Espoo, Finland · International perspective'
 
 export const SITE_TITLE =
-  'Henrique Moreira | International B2B Sales, Commercial Management & Applied AI'
+  'Henrique Moreira | International B2B Sales & Commercial Management | Applied AI for Commercial Decisions'
 
 export const SITE_DESCRIPTION =
-  'International B2B Sales & Commercial Management. Two decades of international B2B commercial experience, extended through applied AI and digital capabilities for commercial processes and business transformation.'
+  '18 years leading international industrial B2B sales. About €26M annual order inflow, 17 markets. Now building AI for commercial decisions.'
+
+/** Compact metrics under the hero — annual order inflow and commercial scope. */
+export const HOME_METRICS = [
+  { value: '18 years', label: 'International industrial B2B.' },
+  { value: 'About €26M', label: 'Annual order inflow (2025).' },
+  { value: '17 markets', label: 'International commercial scope.' },
+  { value: 'Up to €1M', label: 'Delegated annual contract approval authority.' },
+]
+
+export const HOME_METRICS_FOOTNOTE =
+  'Figures reflect annual order inflow and commercial scope in my previous international industrial B2B role; values rounded.'
+
+export const HOME_SCOPE_PARAGRAPH =
+  'Full commercial responsibility for the entire paperboard portfolio in Portugal, alongside management of corrugated agent-market business across Europe and MEA. The combined 2025 scope represented approximately €26M in annual order inflow across 17 markets and approximately 50 active ship-to accounts. Responsibilities included independent commercial negotiations and agreement approvals, as well as management of global accounts under centrally negotiated frameworks.'
+
+export const HOME_PROTOTYPE_STATUS = 'Personal reskilling · Non-commercial'
 
 export const GRYPS_PRIMARY_CTA = 'Explore the GRYPS prototype'
 
@@ -77,17 +92,17 @@ export const FEATURED_PROJECTS = {
     blurb:
       'Assess → score → rank → document a Resilience Signature for Nordic / Arctic remote connectivity (Model v0.4). Reference scenario: mining 83 · B · OneWeb · 85.',
     themes: ['Problem framing', 'Research & data evaluation', 'Decision-support design', 'Prototype development'],
-    status: 'Non-commercial research prototype · Interactive decision-support demonstration',
+    status: 'Personal reskilling · Non-commercial',
   },
   triangora: {
     blurb: 'Multi-agent verification of existing claims through independent evidence.',
     themes: ['Claim verification', 'Evidence triangulation', 'Multi-agent workflows', 'Prototype development'],
-    status: 'Non-commercial research / skill demo',
+    status: 'Personal reskilling · Non-commercial',
   },
   morea: {
     blurb: 'An educational EU AI Act Article 4 literacy walkthrough.',
     themes: ['AI literacy research', 'Educational UX', 'Local-first design', 'Prototype development'],
-    status: 'Educational · Non-commercial · Not a compliance service',
+    status: 'Personal reskilling · Non-commercial · Not a compliance service',
   },
 }
 
@@ -223,7 +238,7 @@ export const NONCOMMERCIAL_LINE =
 export const CONTACT_HEADLINE = "Let's talk about problems worth solving."
 
 export const CONTACT_BODY =
-  'Commercial experience is the foundation. The prototypes show how I extend it. Monopati shows what I am learning next.'
+  'Commercial experience is the foundation. Applied AI prototypes show how I extend it.'
 
 export const MONOPATI_LINK_LABEL = 'View study progress →'
 

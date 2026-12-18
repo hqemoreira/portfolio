@@ -21,3 +21,7 @@ cv/Henrique_Moreira_CV.html
 cv/Henrique_Moreira_CV.pdf
 cv/LINKEDIN.md
 cv/README.md
+
+# Local CV PDF backups (never overwrite; never publish)
+cv/backups/
+cv/_extracted.txt
