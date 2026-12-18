@@ -26,21 +26,7 @@ export const SITE_TITLE =
   'Henrique Moreira | International B2B Sales & Commercial Management | Applied AI for Commercial Decisions'
 
 export const SITE_DESCRIPTION =
-  '18 years leading international industrial B2B sales. About €26M annual order inflow, 17 markets. Now building AI for commercial decisions.'
-
-/** Compact metrics under the hero — annual order inflow and commercial scope. */
-export const HOME_METRICS = [
-  { value: '18 years', label: 'International industrial B2B.' },
-  { value: 'About €26M', label: 'Annual order inflow (2025).' },
-  { value: '17 markets', label: 'International commercial scope.' },
-  { value: 'Up to €1M', label: 'Delegated annual contract approval authority.' },
-]
-
-export const HOME_METRICS_FOOTNOTE =
-  'Figures reflect annual order inflow and commercial scope in my previous international industrial B2B role; values rounded.'
-
-export const HOME_SCOPE_PARAGRAPH =
-  'Full commercial responsibility for the entire paperboard portfolio in Portugal, alongside management of corrugated agent-market business across Europe and MEA. The combined 2025 scope represented approximately €26M in annual order inflow across 17 markets and approximately 50 active ship-to accounts. Responsibilities included independent commercial negotiations and agreement approvals, as well as management of global accounts under centrally negotiated frameworks.'
+  '18 years leading international industrial B2B sales across 17 markets. Now building AI for commercial decisions.'
 
 export const HOME_PROTOTYPE_STATUS = 'Personal reskilling · Non-commercial'
 

@@ -14,7 +14,7 @@ Hiring evaluators and peers scanning skill demos (~60s path: Home → About, a p
 
 ## Job to be done
 
-Understand three connected layers: an international commercial career as the foundation; measurable commercial scope (order inflow / markets / authority, without employer naming); GRYPS (then Triangora, then Morea) as how that experience is being extended; Monopati as further development. Try the GRYPS prototype; view CV / download PDF / LinkedIn; understand the non-commercial posture. The public homepage does not name an employer; detailed CV figures live on `/cv` and the PDF.
+Understand three connected layers: an international commercial career as the foundation; commercial responsibility and international scope (without employer naming on the homepage); GRYPS (then Triangora, then Morea) as how that experience is being extended; Monopati as further development. Try the GRYPS prototype; view CV / download PDF / LinkedIn; understand the non-commercial posture. The public homepage does not name an employer or restate exact order-inflow or volume figures; Profile narrative on `/cv` and the PDF carries approved scope wording only.
 
 ## Surface types
 
@@ -55,7 +55,7 @@ First viewport: **brand monument + B2B identity + punchline + Explore the GRYPS 
 ## Maintain (do not regress)
 
 - **Person-first hero** — `HENRIQUE` / `MOREIRA` monument; amber brand; Lycaon constellation.
-- **Business foundation first** — commercial experience as the foundation; AI prototypes as the extension; Monopati as further development. Not an AI-consultant portfolio. Do not restore an employer name on the homepage or in metadata; homepage metrics use rounded order-inflow scope only.
+- **Business foundation first** — commercial experience as the foundation; AI prototypes as the extension; Monopati as further development. Not an AI-consultant portfolio. Do not restore an employer name on the homepage or in metadata; do not reintroduce homepage metrics strips or exact order-inflow / tonnage figures.
 - **Skimmable homepage** — ~30–60s understanding; depth on `/work/gryps`, `/work/morea`, Triangora disclosure.
 - **Lead with the system under Work** — GRYPS first with live screenshots; never a stack badge wall on the home hero.
 - **Stack as case evidence** — on `/work/gryps` and featured cards.

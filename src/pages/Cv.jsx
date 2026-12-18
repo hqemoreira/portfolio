@@ -128,11 +128,8 @@ export default function Cv({ theme = 'dark' }) {
 
         <section className="cv-block" style={{ marginBottom: 36 }}>
           <SectionTitle color={c.amber}>Professional experience</SectionTitle>
-          <p className="cv-employer" style={{ fontFamily: "'Syne', sans-serif", fontSize: '14px', fontWeight: 700, color: c.ink, margin: '0 0 4px' }}>
+          <p className="cv-employer" style={{ fontFamily: "'Syne', sans-serif", fontSize: '14px', fontWeight: 700, color: c.ink, margin: '0 0 16px' }}>
             {cv.employer.name}
-          </p>
-          <p style={{ fontFamily: "'Lora', serif", fontStyle: 'italic', fontSize: '14px', color: c.muted, margin: '0 0 16px' }}>
-            {cv.employer.place}
           </p>
           <div className="cv-rail" style={{ borderLeft: `1px solid ${c.border}`, marginLeft: 4, paddingLeft: 18 }}>
             {cv.roles.map((role) => (

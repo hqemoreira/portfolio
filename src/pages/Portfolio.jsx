@@ -19,10 +19,7 @@ import {
   HERO_LOCATION,
   HERO_SUBLINE,
   HERO_SUPPORT,
-  HOME_METRICS,
-  HOME_METRICS_FOOTNOTE,
   HOME_PROTOTYPE_STATUS,
-  HOME_SCOPE_PARAGRAPH,
   EXPERIENCE_PARAS,
   NONCOMMERCIAL_LINE,
   LINKEDIN_URL,
@@ -683,92 +680,6 @@ function Hero({ isLight }) {
           />
         </div>
       </div>
-    </section>
-  )
-}
-
-function MetricsAndScope({ isLight }) {
-  const { phone } = useBreakpoint()
-  const c = t(isLight)
-
-  return (
-    <section
-      aria-label="Commercial scope"
-      style={{
-        maxWidth: 920,
-        margin: '0 auto',
-        paddingTop: phone ? 8 : 4,
-        paddingBottom: phone ? 28 : 36,
-        paddingLeft: phone ? 'max(16px, env(safe-area-inset-left))' : 40,
-        paddingRight: phone ? 'max(16px, env(safe-area-inset-right))' : 40,
-        boxSizing: 'border-box',
-      }}
-    >
-      <div
-        style={{
-          display: 'grid',
-          gridTemplateColumns: phone ? '1fr 1fr' : 'repeat(4, minmax(0, 1fr))',
-          gap: phone ? '18px 12px' : '20px 24px',
-          borderTop: `1px solid ${c.divider}`,
-          borderBottom: `1px solid ${c.divider}`,
-          paddingTop: phone ? 22 : 26,
-          paddingBottom: phone ? 22 : 26,
-        }}
-      >
-        {HOME_METRICS.map((metric) => (
-          <div key={metric.value} style={{ minWidth: 0, textAlign: phone ? 'left' : 'center' }}>
-            <div
-              style={{
-                fontFamily: "'Syne', sans-serif",
-                fontSize: phone ? '15px' : '17px',
-                fontWeight: 700,
-                color: c.ink,
-                letterSpacing: '0.01em',
-                marginBottom: 6,
-                lineHeight: 1.25,
-              }}
-            >
-              {metric.value}
-            </div>
-            <div
-              style={{
-                fontFamily: "'Lora', serif",
-                fontSize: phone ? '12px' : '13px',
-                color: c.muted,
-                lineHeight: 1.45,
-              }}
-            >
-              {metric.label}
-            </div>
-          </div>
-        ))}
-      </div>
-      <p
-        style={{
-          fontFamily: "'JetBrains Mono', monospace",
-          fontSize: '8px',
-          letterSpacing: '0.06em',
-          color: c.quiet,
-          lineHeight: 1.55,
-          margin: '12px 0 0',
-          textAlign: phone ? 'left' : 'center',
-        }}
-      >
-        {HOME_METRICS_FOOTNOTE}
-      </p>
-      <p
-        style={{
-          fontFamily: "'Lora', serif",
-          fontSize: phone ? '14px' : '15px',
-          color: c.body,
-          lineHeight: 1.7,
-          margin: phone ? '20px 0 0' : '24px auto 0',
-          maxWidth: 720,
-          textAlign: phone ? 'left' : 'center',
-        }}
-      >
-        {HOME_SCOPE_PARAGRAPH}
-      </p>
     </section>
   )
 }
@@ -1597,7 +1508,7 @@ export default function Portfolio({ theme = 'dark' }) {
           email: 'hqe.moreira@gmail.com',
           jobTitle: 'International B2B Sales & Commercial Management',
           description:
-            'International B2B commercial management with 18 years in international industrial B2B. About €26M annual order inflow across 17 markets. Applied AI prototypes for commercial decisions. Personal reskilling, non-commercial. Lead proof: GRYPS.',
+            'International B2B commercial management with 18 years in international industrial B2B across 17 markets. Applied AI prototypes for commercial decisions. Personal reskilling, non-commercial. Lead proof: GRYPS.',
           address: { '@type': 'PostalAddress', addressLocality: 'Espoo', addressCountry: 'FI' },
           sameAs: ['https://www.linkedin.com/in/hqemoreira'],
           knowsAbout: ['International B2B', 'Industrial Business', 'Commercial Operations', 'Pricing', 'Key Accounts', 'Applied AI'],
@@ -1670,7 +1581,6 @@ export default function Portfolio({ theme = 'dark' }) {
     <div style={{ background: c.bg, minHeight: '100vh', overflowX: 'hidden', transition: 'background 0.4s ease' }}>
       <BgLayers isLight={isLight} />
       <Hero isLight={isLight} />
-      <MetricsAndScope isLight={isLight} />
       <Capabilities isLight={isLight} />
       <CommercialExpertise isLight={isLight} />
       <BidConcept isLight={isLight} />

@@ -217,7 +217,6 @@ function buildHtml() {
 
   <h2>Professional experience</h2>
   <p class="employer">${escapeHtml(cv.employer.name)}</p>
-  <p class="employer-place">${escapeHtml(cv.employer.place)}</p>
   ${roles}
 
   <div class="section">
