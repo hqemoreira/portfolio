@@ -61,7 +61,6 @@ export const cv = {
     {
       title: 'Sales Manager',
       dates: '01/2018–05/2026',
-      place: 'Finland · International industrial B2B (paperboard)',
       points: [
         'Full commercial responsibility for Portugal across the entire paperboard portfolio, and commercial management of corrugated agent-market business across Europe and MEA.',
         'Independently negotiated, approved and confirmed annual customer agreements within delegated authority up to €1M.',
@@ -72,17 +71,15 @@ export const cv = {
       ],
     },
     {
-      title: 'Sales Support Manager – Commercial Reporting & Business Insights',
+      title: 'Sales Support Manager',
       dates: '04/2015–12/2017',
-      place: 'Finland',
       points: [
         'Budgeting, forecasting, reporting, pricing and contract support to the Commercial Director.',
       ],
     },
     {
-      title: 'Customer Service Coordinator & Business Process',
+      title: 'Customer Service Coordinator',
       dates: '04/2008–03/2015',
-      place: 'Belgium / Finland',
       points: [
         'International order-to-delivery coordination, export documentation, CRM master data and process improvement across Sales, Mill Operations and Credit Management.',
       ],

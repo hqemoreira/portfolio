@@ -52,13 +52,15 @@ function buildHtml() {
   const roles = cv.roles
     .map((role) => {
       const bullets = role.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('\n')
+      const placeLine = role.place
+        ? `\n      <div class="job-sub">${escapeHtml(role.place)}</div>`
+        : ''
       return `
     <div class="job">
       <div class="job-head">
         <div class="job-title">${escapeHtml(role.title)}</div>
         <div class="job-dates">${escapeHtml(role.dates)}</div>
-      </div>
-      <div class="job-sub">${escapeHtml(cv.employer.name)} · ${escapeHtml(role.place)}</div>
+      </div>${placeLine}
       <ul class="bullets">
         ${bullets}
       </ul>

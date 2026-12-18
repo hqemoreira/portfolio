@@ -146,10 +146,12 @@ export default function Cv({ theme = 'dark' }) {
                     <time>{role.dates}</time>
                   </p>
                 </div>
-                <p style={{ fontFamily: "'Lora', serif", fontStyle: 'italic', fontSize: '14px', color: c.muted, margin: '4px 0 8px' }}>
-                  {role.place}
-                </p>
-                <ul style={{ margin: 0, paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                {role.place ? (
+                  <p style={{ fontFamily: "'Lora', serif", fontStyle: 'italic', fontSize: '14px', color: c.muted, margin: '4px 0 8px' }}>
+                    {role.place}
+                  </p>
+                ) : null}
+                <ul style={{ margin: role.place ? 0 : '8px 0 0', paddingLeft: '1.15em', display: 'flex', flexDirection: 'column', gap: 6 }}>
                   {role.points.map((point) => (
                     <li key={point.slice(0, 40)} style={{ fontFamily: "'Lora', serif", fontSize: '15px', lineHeight: 1.6 }}>
                       {point}
