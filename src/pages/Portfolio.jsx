@@ -950,8 +950,8 @@ function GrypsCase({ isLight }) {
           <div style={{ ...figCap }}>
             <CaseShot
               src="/work/gryps-signature.png"
-              alt="GRYPS live hero with R&D PROTOTYPE chip and mining Resilience Signature 83 · B, Rec #1 OneWeb · 85"
-              caption="Live reference · mining 83 · B · OneWeb · 85 · Model v0.4 · R&D PROTOTYPE chip (no amber banner)"
+              alt="GRYPS homepage with the current mark, R&D PROTOTYPE chip, and mining Resilience Signature 83 · B, Rec #1 OneWeb · 85"
+              caption="Live GRYPS page · mining 83 · B · OneWeb · 85 · Model v0.4 · score, grade, risks, ranked options"
               border={c.iceBorder}
             />
           </div>

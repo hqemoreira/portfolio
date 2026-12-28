@@ -180,15 +180,15 @@ export default function GrypsCase({ theme = 'dark' }) {
         <figure style={{ margin: '0 0 28px', maxWidth: 900 }}>
           <img
             src="/work/gryps-signature.png"
-            alt="GRYPS live hero with R&D PROTOTYPE chip and mining Resilience Signature 83 · B, Rec #1 OneWeb · 85"
-            width={1200}
-            height={750}
+            alt="GRYPS homepage with the current mark, R&D PROTOTYPE chip, and mining Resilience Signature 83 · B, Rec #1 OneWeb · 85"
+            width={1600}
+            height={980}
             loading="eager"
             decoding="async"
             style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.iceBorder}`, borderRadius: 2, background: '#0B0F17' }}
           />
           <figcaption style={{ marginTop: 8, fontFamily: "'JetBrains Mono', monospace", fontSize: '8px', letterSpacing: '0.08em', color: c.quiet, lineHeight: 1.55 }}>
-            Live reference · mining 83 · B · OneWeb · 85 · Model v0.4 · R&D PROTOTYPE chip beside wordmark
+            Live GRYPS page · mining 83 · B · OneWeb · 85 · Model v0.4 · score, grade, risks, ranked options
           </figcaption>
         </figure>
 
@@ -236,9 +236,9 @@ export default function GrypsCase({ theme = 'dark' }) {
               <figure style={{ margin: '20px 0 0' }}>
                 <img
                   src="/work/gryps-fi-hero.png"
-                  alt="GRYPS Finnish UI with T&K-PROTOTYYPPI chip and mining Signature 83 · B, OneWeb · 85"
-                  width={1200}
-                  height={750}
+                  alt="GRYPS Finnish UI with the current mark, T&K-PROTOTYYPPI chip, and mining Signature 83 · B, OneWeb · 85"
+                  width={1600}
+                  height={980}
                   loading="lazy"
                   decoding="async"
                   style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.iceBorder}`, borderRadius: 2 }}
@@ -272,6 +272,20 @@ export default function GrypsCase({ theme = 'dark' }) {
 
             <CaseSection id="demonstration" label={caseCopy.demonstration.label} accent={c.amber}>
               <Paras paras={caseCopy.demonstration.paras} c={c} />
+              <figure style={{ margin: '20px 0 0' }}>
+                <img
+                  src="/work/gryps-advisor-signature.png"
+                  alt="GRYPS Advisor Resilience Signature — mining 83 · B, two-layer score, ranked #1 OneWeb, top risks and model commentary"
+                  width={1600}
+                  height={980}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.iceBorder}`, borderRadius: 2, background: '#0B0F17' }}
+                />
+                <figcaption style={{ marginTop: 8, fontFamily: "'JetBrains Mono', monospace", fontSize: '8px', letterSpacing: '0.08em', color: c.quiet }}>
+                  Advisor result · mining 83 · B · ranked #1 OneWeb · Model v0.4
+                </figcaption>
+              </figure>
               <div
                 style={{
                   marginTop: 20,
@@ -283,9 +297,9 @@ export default function GrypsCase({ theme = 'dark' }) {
                 <figure style={{ margin: 0 }}>
                   <img
                     src="/work/gryps-mobile-signature.png"
-                    alt="GRYPS mobile Signature card — mining 83 · B with R&D PROTOTYPE chip and OneWeb · 85"
-                    width={750}
-                    height={1334}
+                    alt="GRYPS mobile Signature card — current mark, mining 83 · B, R&D PROTOTYPE chip, OneWeb · 85"
+                    width={1600}
+                    height={980}
                     loading="lazy"
                     decoding="async"
                     style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.iceBorder}`, borderRadius: 2, background: '#0B0F17' }}
@@ -297,9 +311,9 @@ export default function GrypsCase({ theme = 'dark' }) {
                 <figure style={{ margin: 0 }}>
                   <img
                     src="/work/gryps-footer-disclosure.png"
-                    alt="GRYPS footer disclosure — non-commercial R&D research prototype, Model v0.4, Espoo Finland"
-                    width={1200}
-                    height={750}
+                    alt="GRYPS footer disclosure — current mark, non-commercial research prototype, Model v0.4, Espoo Finland"
+                    width={1600}
+                    height={900}
                     loading="lazy"
                     decoding="async"
                     style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.iceBorder}`, borderRadius: 2, background: '#0B0F17' }}
