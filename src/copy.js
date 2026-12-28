@@ -425,20 +425,21 @@ export const BID_CASE = {
   },
   summary: {
     label: 'Illustrative decision summary',
-    note: 'One-page skill demonstration. Not a client deliverable and not a consultancy offer. Read the filled packet first, then the method notes.',
+    note: 'One-page skill demonstration. This is not a client deliverable and not a consultancy offer. Read the example account file first, then the method notes.',
     howToRead: [
-      { label: 'Known', text: 'Stated in the packet and consistent enough to use.' },
+      { label: 'Known', text: 'Written in the documents and consistent enough to use.' },
       { label: 'Open', text: 'Present, but unresolved, incomplete or in conflict.' },
-      { label: 'Missing', text: 'Needed for the review, and not in the packet.' },
+      { label: 'Missing', text: 'Needed for the review, and not in the documents.' },
     ],
     packet: {
-      label: 'Illustrative account packet',
-      badge: 'Synthetic example · not a real account',
+      label: 'Example account file',
+      badge: 'Illustrative example · not a real account',
       intro:
-        'Four short documents for one illustrative account. Read what they state, then the known / open / missing split. The summary prepares a review. It is not an approval.',
+        'An account file is the set of documents gathered for one account before a commercial decision. This example uses four short documents. Read what they say, then the known, open and missing summary. The summary prepares a review. It is not an approval.',
       decision:
-        'Decision being prepared: does the commercial team have enough aligned information to start a terms and contract review? The commitment itself stays with the people responsible.',
-      documentsLabel: 'What the illustrative documents state',
+        'Decision under review: does the commercial team have enough consistent information to start a terms and contract review? The commitment itself stays with the people responsible.',
+      documentsLabel: 'What the example documents say',
+      splitLabel: 'Known, open and missing summary',
       documents: [
         {
           name: 'Requirement note',
@@ -479,7 +480,7 @@ export const BID_CASE = {
         {
           id: 'known',
           label: 'Known',
-          hint: 'Stated in the packet and consistent enough to use.',
+          hint: 'Written in the documents and consistent enough to use.',
           items: [
             'Product family: cold-rolled steel coil.',
             'Requested window and production feasibility both name 8–19 March 2027.',
@@ -503,7 +504,7 @@ export const BID_CASE = {
         {
           id: 'missing',
           label: 'Missing',
-          hint: 'Needed for the review, and not in the packet.',
+          hint: 'Needed for the review, and not in the documents.',
           items: [
             'Credit confirmation.',
             'Final delivery addresses for Finland and Germany.',
@@ -514,7 +515,7 @@ export const BID_CASE = {
         },
       ],
       reading:
-        'The packet is not ready for a terms and contract review. Incoterms and the production window are aligned. Volume, payment timing and the listed delivery market are not. Credit confirmation, delivery addresses, the specification revision, exception approval and a named owner are still absent.',
+        'This example is not ready for a terms and contract review. Incoterms and the production window agree. Volume, payment timing and the listed delivery market do not. Credit confirmation, delivery addresses, the specification revision, exception approval and a named owner are still missing.',
       staysWithPeople:
         'Approvals, contractual commitments and negotiations stay with the people responsible. This summary prepares the review. It does not close it.',
     },
@@ -529,7 +530,7 @@ export const BID_CASE = {
       },
       {
         label: 'Sources used',
-        text: 'The public case text, plus one synthetic account packet written for this page. No confidential employer figures, no real account, and no live system extract.',
+        text: 'The public case text, plus one illustrative account file written for this page. No confidential employer figures, no real account, and no live system extract.',
       },
       {
         label: 'Finding',
@@ -545,7 +546,7 @@ export const BID_CASE = {
       },
       {
         label: 'Next step',
-        text: 'Use this filled packet as the baseline. A tool is useful only if it rebuilds the same known / open / missing split from the same illustrative documents without hiding a gap.',
+        text: 'Use this example account file as the starting point. A tool is useful only if it rebuilds the same known, open and missing summary from the same documents without hiding a gap.',
       },
     ],
     limitation:

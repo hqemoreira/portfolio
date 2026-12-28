@@ -115,7 +115,7 @@ function PacketSummary({ packet, c, stack }) {
           margin: '20px 0 10px',
         }}
       >
-        Known / open / missing split
+        {packet.splitLabel}
       </div>
       <div
         style={{
@@ -260,7 +260,7 @@ export default function BidCase({ theme = 'dark' }) {
             textDecoration: 'none',
           }}
         >
-          Read the illustrative packet
+          Read the example account file
         </a>
 
         <div
@@ -400,7 +400,7 @@ export default function BidCase({ theme = 'dark' }) {
               { label: 'Setting', value: 'Multi-market B2B commercial operations' },
               { label: 'Focus', value: 'Information, pricing and coordination' },
               { label: 'Applications', value: 'Support for preparation' },
-              { label: 'Summary', value: 'Known / open / missing packet' },
+              { label: 'Summary', value: 'Known, open and missing summary' },
               { label: 'Decisions', value: 'Stay with the people responsible' },
             ]}
           />
