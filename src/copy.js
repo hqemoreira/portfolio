@@ -423,6 +423,42 @@ export const BID_CASE = {
       'Fewer omissions in proposals, pricing reviews and customer commitments.',
     ],
   },
+  summary: {
+    label: 'Illustrative decision summary',
+    note: 'One-page skill demonstration. Not a client deliverable and not a consultancy offer.',
+    items: [
+      {
+        label: 'Business question',
+        text: 'When commercial information is spread across documents, inboxes and teams, what can a decision-maker know before a pricing or contract commitment?',
+      },
+      {
+        label: 'Current state',
+        text: 'International B2B work depends on keeping customer requirements, commercial terms and internal conditions aligned. Those items are still compared by hand. Missing information and inconsistencies often surface late, and earlier terms are hard to retrieve when a decision is close.',
+      },
+      {
+        label: 'Sources used',
+        text: 'This public case text only. No confidential employer figures, no invented client or account, and no live system extract.',
+      },
+      {
+        label: 'Finding',
+        text: 'The useful first job is preparation, not automation of the decision. A structured summary can show what is known, open or missing across an account. Pricing approvals, contractual commitments and customer negotiations stay with the people responsible.',
+      },
+      {
+        label: 'Tool versus custom',
+        text: 'A market document tool or a general language model can extract and regroup text for a first literacy pass. A custom workflow is only worth considering later if the same comparison must be repeated, with named sources, a stable field list and a human approval step. Extracted text can be incomplete, a model can misread a term, and neither path replaces the person who owns the commitment. This page does not select a vendor and does not claim a deployment.',
+      },
+      {
+        label: 'Unknowns',
+        text: 'Which documents a real account would include. Whether historical terms are stored in a retrievable system. How often late inconsistencies change a commercial outcome.',
+      },
+      {
+        label: 'Next step',
+        text: 'Take one illustrative account packet, list the fields a reviewer needs, and write the known / open / missing summary by hand first. Only then test whether a tool shortens that same summary without hiding gaps.',
+      },
+    ],
+    limitation:
+      'Illustrative learning summary. Not a site survey of a company process, not a measured productivity result, and not advice to buy software. Personal reskilling project · Non-commercial · Not a product for sale · No accounts / no billing.',
+  },
 }
 
 export const CV_PATH = '/Henrique_Moreira_CV.pdf'

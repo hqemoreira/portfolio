@@ -131,6 +131,61 @@ export default function BidCase({ theme = 'dark' }) {
             <CaseSection id="value" label={study.value.label} accent={c.amber}>
               <BulletList items={study.value.items} c={c} />
             </CaseSection>
+            {study.summary && (
+              <CaseSection id="summary" label={study.summary.label} accent={c.amber}>
+                <p
+                  style={{
+                    fontFamily: "'Lora', serif",
+                    fontSize: '15px',
+                    color: c.body,
+                    lineHeight: 1.8,
+                    margin: '0 0 20px',
+                  }}
+                >
+                  {study.summary.note}
+                </p>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+                  {study.summary.items.map((item) => (
+                    <div key={item.label}>
+                      <div
+                        style={{
+                          fontFamily: "'JetBrains Mono', monospace",
+                          fontSize: '9px',
+                          letterSpacing: '0.18em',
+                          textTransform: 'uppercase',
+                          color: c.quiet,
+                          marginBottom: 6,
+                        }}
+                      >
+                        {item.label}
+                      </div>
+                      <p
+                        style={{
+                          fontFamily: "'Lora', serif",
+                          fontSize: '15px',
+                          color: c.body,
+                          lineHeight: 1.8,
+                          margin: 0,
+                        }}
+                      >
+                        {item.text}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+                <p
+                  style={{
+                    fontFamily: "'Lora', serif",
+                    fontSize: '14px',
+                    color: c.body,
+                    lineHeight: 1.7,
+                    margin: '20px 0 0',
+                  }}
+                >
+                  {study.summary.limitation}
+                </p>
+              </CaseSection>
+            )}
           </div>
           <TelemetryRail
             isLight={isLight}
@@ -138,6 +193,7 @@ export default function BidCase({ theme = 'dark' }) {
               { label: 'Setting', value: 'Multi-market B2B commercial operations' },
               { label: 'Focus', value: 'Information, pricing and coordination' },
               { label: 'Applications', value: 'Support for preparation' },
+              { label: 'Summary', value: 'Illustrative decision summary' },
               { label: 'Decisions', value: 'Stay with the people responsible' },
             ]}
           />

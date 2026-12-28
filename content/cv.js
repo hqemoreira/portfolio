@@ -47,7 +47,8 @@ export const cv = {
     },
     {
       label: 'Applied AI',
-      detail: 'working prototypes that turn scattered information into clearer decisions.',
+      detail:
+        'working prototypes that turn scattered information into clearer decisions. Illustrative decision summary: henriquemoreira.eu/work/bids.',
     },
   ],
 

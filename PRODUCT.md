@@ -34,7 +34,7 @@ Understand three connected layers: an international commercial career as the fou
 
 No SaaS, pricing pages, waitlists, or “production customer” claims. Do not put employer names, employment dates, or CV performance figures on the public site. Seed/demo numbers are illustrative where noted on GRYPS. Do not present applied AI as a replacement for the commercial career, and do not restore an AI-consultant or AI-engineer identity. FORGE stays private-only.
 
-`/work/bids` is the applied commercial case, “Applying AI to International B2B Commercial Processes.” It states the commercial problem once, then the operational friction, six proposed AI applications, and the business value they could support. Pricing approvals, contractual commitments and customer negotiations stay with the people responsible. It is not build proof. GRYPS remains the lead prototype.
+`/work/bids` is the applied commercial case, “Applying AI to International B2B Commercial Processes.” It states the commercial problem once, then the operational friction, six proposed AI applications, the business value they could support, and one illustrative decision summary. Pricing approvals, contractual commitments and customer negotiations stay with the people responsible. It is not build proof. GRYPS remains the lead prototype.
 
 ## Positioning lock
 
