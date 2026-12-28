@@ -425,23 +425,115 @@ export const BID_CASE = {
   },
   summary: {
     label: 'Illustrative decision summary',
-    note: 'One-page skill demonstration. Not a client deliverable and not a consultancy offer.',
+    note: 'One-page skill demonstration. Not a client deliverable and not a consultancy offer. Read the filled packet first, then the method notes.',
+    howToRead: [
+      { label: 'Known', text: 'Stated in the packet and consistent enough to use.' },
+      { label: 'Open', text: 'Present, but unresolved, incomplete or in conflict.' },
+      { label: 'Missing', text: 'Needed for the review, and not in the packet.' },
+    ],
+    packet: {
+      label: 'Illustrative account packet',
+      badge: 'Synthetic example · not a real account',
+      intro:
+        'Four short documents for one illustrative account. Read what they state, then the known / open / missing split. The summary prepares a review. It is not an approval.',
+      decision:
+        'Decision being prepared: does the commercial team have enough aligned information to start a terms and contract review? The commitment itself stays with the people responsible.',
+      documentsLabel: 'What the illustrative documents state',
+      documents: [
+        {
+          name: 'Requirement note',
+          items: [
+            'Product family: cold-rolled steel coil.',
+            'Delivery markets: Finland and Germany.',
+            'Requested window: 8–19 March 2027.',
+            'Requested volume: 120 units.',
+            'Quality specification named: QS-240. No revision date.',
+          ],
+        },
+        {
+          name: 'Draft commercial terms',
+          items: [
+            'Incoterms: CIP, named destination.',
+            'Payment timing: 30 days from invoice.',
+            'Listed delivery market: Finland only.',
+            'Volume: 100 units.',
+            'Delivery window: 8–19 March 2027.',
+          ],
+        },
+        {
+          name: 'Internal supply note',
+          items: [
+            'A production slot for 8–19 March 2027 is feasible for this product family.',
+            'The note does not split dates by market.',
+          ],
+        },
+        {
+          name: 'Earlier agreement extract',
+          items: [
+            'Previous Incoterms: CIP, named destination.',
+            'Previous payment timing: 45 days from invoice.',
+          ],
+        },
+      ],
+      groups: [
+        {
+          id: 'known',
+          label: 'Known',
+          hint: 'Stated in the packet and consistent enough to use.',
+          items: [
+            'Product family: cold-rolled steel coil.',
+            'Requested window and production feasibility both name 8–19 March 2027.',
+            'Incoterms: draft terms and the earlier extract both say CIP, named destination.',
+            'Draft terms state payment timing: 30 days from invoice.',
+            'Requirement note names two delivery markets: Finland and Germany.',
+          ],
+        },
+        {
+          id: 'open',
+          label: 'Open',
+          hint: 'Present, but unresolved, incomplete or in conflict.',
+          items: [
+            'Volume: requirement note 120 units; draft terms 100 units.',
+            'Payment timing: draft terms 30 days; earlier agreement 45 days. No note names the intended timing.',
+            'Delivery market: requirement note names Finland and Germany; draft terms list Finland only.',
+            'Quality specification QS-240 is named, with no revision date.',
+            'Finland and Germany may need different delivery dates. No owner is named for that exception.',
+          ],
+        },
+        {
+          id: 'missing',
+          label: 'Missing',
+          hint: 'Needed for the review, and not in the packet.',
+          items: [
+            'Credit confirmation.',
+            'Final delivery addresses for Finland and Germany.',
+            'Written confirmation of the QS-240 revision.',
+            'Internal approval status for any exception to standard terms.',
+            'Named owner for the next account conversation.',
+          ],
+        },
+      ],
+      reading:
+        'The packet is not ready for a terms and contract review. Incoterms and the production window are aligned. Volume, payment timing and the listed delivery market are not. Credit confirmation, delivery addresses, the specification revision, exception approval and a named owner are still absent.',
+      staysWithPeople:
+        'Approvals, contractual commitments and negotiations stay with the people responsible. This summary prepares the review. It does not close it.',
+    },
     items: [
       {
         label: 'Business question',
-        text: 'When commercial information is spread across documents, inboxes and teams, what can a decision-maker know before a pricing or contract commitment?',
+        text: 'When commercial information is spread across documents, inboxes and teams, what can a decision-maker know before a terms or contract commitment?',
       },
       {
         label: 'Current state',
-        text: 'International B2B work depends on keeping customer requirements, commercial terms and internal conditions aligned. Those items are still compared by hand. Missing information and inconsistencies often surface late, and earlier terms are hard to retrieve when a decision is close.',
+        text: 'International B2B work depends on keeping requirements, commercial terms and internal conditions aligned. Those items are still compared by hand. Missing information and inconsistencies often surface late, and earlier terms are hard to retrieve when a decision is close.',
       },
       {
         label: 'Sources used',
-        text: 'This public case text only. No confidential employer figures, no invented client or account, and no live system extract.',
+        text: 'The public case text, plus one synthetic account packet written for this page. No confidential employer figures, no real account, and no live system extract.',
       },
       {
         label: 'Finding',
-        text: 'The useful first job is preparation, not automation of the decision. A structured summary can show what is known, open or missing across an account. Pricing approvals, contractual commitments and customer negotiations stay with the people responsible.',
+        text: 'The useful first job is preparation, not automation of the decision. A structured summary can show what is known, open or missing across an account. Approvals, contractual commitments and negotiations stay with the people responsible.',
       },
       {
         label: 'Tool versus custom',
@@ -453,11 +545,11 @@ export const BID_CASE = {
       },
       {
         label: 'Next step',
-        text: 'Take one illustrative account packet, list the fields a reviewer needs, and write the known / open / missing summary by hand first. Only then test whether a tool shortens that same summary without hiding gaps.',
+        text: 'Use this filled packet as the baseline. A tool is useful only if it rebuilds the same known / open / missing split from the same illustrative documents without hiding a gap.',
       },
     ],
     limitation:
-      'Illustrative learning summary. Not a site survey of a company process, not a measured productivity result, and not advice to buy software. Personal reskilling project · Non-commercial · Not a product for sale · No accounts / no billing.',
+      'Illustrative learning summary. Not a site survey of a company process, not a measured productivity result, and not advice to select software. Personal reskilling project · Non-commercial · Not a product for sale · No accounts / no billing.',
   },
 }
 
