@@ -275,7 +275,7 @@ export default function GrypsCase({ theme = 'dark' }) {
               <figure style={{ margin: '20px 0 0' }}>
                 <img
                   src="/work/gryps-advisor-signature.png"
-                  alt="GRYPS Advisor Resilience Signature — mining 83 · B, two-layer score, ranked #1 OneWeb, top risks and model commentary"
+                  alt="GRYPS Advisor teaser — mining 83 · B, two-layer score 12/20 and 71/80, model hash, ranked #1 OneWeb"
                   width={1600}
                   height={980}
                   loading="lazy"
@@ -283,7 +283,7 @@ export default function GrypsCase({ theme = 'dark' }) {
                   style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.iceBorder}`, borderRadius: 2, background: '#0B0F17' }}
                 />
                 <figcaption style={{ marginTop: 8, fontFamily: "'JetBrains Mono', monospace", fontSize: '8px', letterSpacing: '0.08em', color: c.quiet }}>
-                  Advisor result · mining 83 · B · ranked #1 OneWeb · Model v0.4
+                  Advisor teaser · mining 83 · B · two-layer score · ranked #1 OneWeb · Model v0.4
                 </figcaption>
               </figure>
               <div
@@ -297,7 +297,7 @@ export default function GrypsCase({ theme = 'dark' }) {
                 <figure style={{ margin: 0 }}>
                   <img
                     src="/work/gryps-mobile-signature.png"
-                    alt="GRYPS mobile Signature card — current mark, mining 83 · B, R&D PROTOTYPE chip, OneWeb · 85"
+                    alt="GRYPS mobile Advisor teaser — mining 83 · B, two-layer composition, ranked #1 OneWeb"
                     width={1600}
                     height={980}
                     loading="lazy"
@@ -305,7 +305,7 @@ export default function GrypsCase({ theme = 'dark' }) {
                     style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.iceBorder}`, borderRadius: 2, background: '#0B0F17' }}
                   />
                   <figcaption style={{ marginTop: 8, fontFamily: "'JetBrains Mono', monospace", fontSize: '8px', letterSpacing: '0.08em', color: c.quiet }}>
-                    Mobile · Signature 83 · B · OneWeb · 85
+                    Mobile Advisor teaser · 83 · B · composition bars · OneWeb
                   </figcaption>
                 </figure>
                 <figure style={{ margin: 0 }}>

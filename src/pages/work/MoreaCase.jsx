@@ -119,20 +119,58 @@ export default function MoreaCase({ theme = 'dark' }) {
           An educational Article 4 Evidence Pack walkthrough — literacy trail for AI inventory, roles, and an illustrative exportable pack.
         </p>
 
-        <figure style={{ margin: '0 0 28px', maxWidth: 900 }}>
+        <figure style={{ margin: '0 0 20px', maxWidth: 900 }}>
           <img
-            src="/work/morea-dossier.png"
-            alt="Morea sample Evidence Pack dossier with track, inventory, quiz score, and verification ID"
-            width={1200}
-            height={750}
+            src="/work/morea-hero.png"
+            alt="Morea homepage: educational Evidence Pack walkthrough, illustrative pack preview, and six-step literacy trail"
+            width={2160}
+            height={1350}
             loading="eager"
             decoding="async"
             style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.border}`, borderRadius: 2 }}
           />
           <figcaption style={{ marginTop: 8, fontFamily: "'JetBrains Mono', monospace", fontSize: '8px', letterSpacing: '0.08em', color: c.quiet, lineHeight: 1.55 }}>
-            Illustrative Evidence Pack · dated, hashable, printable · not auditor attestation
+            Educational Article 4 walkthrough · inventory to Evidence Pack · not a compliance service
           </figcaption>
         </figure>
+        <div
+          style={{
+            margin: '0 0 28px',
+            maxWidth: 900,
+            display: 'grid',
+            gridTemplateColumns: phone ? '1fr' : '1fr 1fr',
+            gap: 16,
+          }}
+        >
+          <figure style={{ margin: 0 }}>
+            <img
+              src="/work/morea-inventory.png"
+              alt="Morea inventory step with ChatGPT and Microsoft Copilot selected, purpose and data-sensitivity fields, and the six-step trail"
+              width={2160}
+              height={1350}
+              loading="lazy"
+              decoding="async"
+              style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.border}`, borderRadius: 2 }}
+            />
+            <figcaption style={{ marginTop: 8, fontFamily: "'JetBrains Mono', monospace", fontSize: '8px', letterSpacing: '0.08em', color: c.quiet, lineHeight: 1.55 }}>
+              Step 01 · Inventory · stays in the browser until export
+            </figcaption>
+          </figure>
+          <figure style={{ margin: 0 }}>
+            <img
+              src="/work/morea-dossier.png"
+              alt="Morea sample Evidence Pack dossier with track, inventory, quiz score, verification ID, and content hash"
+              width={2160}
+              height={1350}
+              loading="lazy"
+              decoding="async"
+              style={{ width: '100%', height: 'auto', display: 'block', border: `1px solid ${c.border}`, borderRadius: 2 }}
+            />
+            <figcaption style={{ marginTop: 8, fontFamily: "'JetBrains Mono', monospace", fontSize: '8px', letterSpacing: '0.08em', color: c.quiet, lineHeight: 1.55 }}>
+              Illustrative Evidence Pack · dated, hashable, printable · not auditor attestation
+            </figcaption>
+          </figure>
+        </div>
 
         <div
           style={{

@@ -949,9 +949,9 @@ function GrypsCase({ isLight }) {
 
           <div style={{ ...figCap }}>
             <CaseShot
-              src="/work/gryps-signature.png"
-              alt="GRYPS homepage with the current mark, R&D PROTOTYPE chip, and mining Resilience Signature 83 · B, Rec #1 OneWeb · 85"
-              caption="Live GRYPS page · mining 83 · B · OneWeb · 85 · Model v0.4 · score, grade, risks, ranked options"
+              src="/work/gryps-advisor-signature.png"
+              alt="GRYPS Advisor teaser — mining 83 · B, two-layer score 12/20 and 71/80, model hash, ranked #1 OneWeb"
+              caption="Advisor teaser · mining 83 · B · two-layer score · ranked #1 OneWeb · Model v0.4"
               border={c.iceBorder}
             />
           </div>
@@ -1076,8 +1076,14 @@ function Work({ isLight }) {
           <div style={{ ...figCap }}>
             <CaseShot
               src="/work/triangora-verdict.png"
-              alt="Triangora verification diagram — claim, independent source families, verdict"
+              alt="Triangora sample verification report with original submission, claim register, and Mostly accurate, Disputed, and Unverified verdicts"
               caption={TRIANGORA_CAPTION}
+              border={c.border}
+            />
+            <CaseShot
+              src="/work/triangora-claim.png"
+              alt="Triangora claim C001 with two independent supporting families, one dependent republication not counted, rationale, and limitations"
+              caption="Independent families count. A republished article is not a second source. Abstention stays available."
               border={c.border}
             />
           </div>
@@ -1120,8 +1126,14 @@ function Work({ isLight }) {
           <ProjectBrief brief={PROJECT_BRIEFS.morea} ink={c.ink} body={c.body} />
           <div style={{ ...figCap }}>
             <CaseShot
+              src="/work/morea-hero.png"
+              alt="Morea homepage: educational Evidence Pack walkthrough, illustrative pack preview, and six-step literacy trail"
+              caption="Educational Article 4 walkthrough · inventory to Evidence Pack · not a compliance service"
+              border={c.border}
+            />
+            <CaseShot
               src="/work/morea-dossier.png"
-              alt="Morea sample Evidence Pack dossier with track, inventory, quiz, and verification ID"
+              alt="Morea sample Evidence Pack dossier with track, inventory, quiz, verification ID, and content hash"
               caption="Illustrative Evidence Pack · dated, hashable, printable · not auditor attestation"
               border={c.border}
             />

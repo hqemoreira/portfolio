@@ -206,7 +206,7 @@ export const PROJECT_BRIEFS = {
 }
 
 export const TRIANGORA_CAPTION =
-  "Doesn't generate claims. Independently verifies existing claims against supporting evidence."
+  'Sample report · original submission, claim register, and verdicts · illustrative fictional data'
 
 export const TRIANGORA_BLURB = FEATURED_PROJECTS.triangora.blurb
 
